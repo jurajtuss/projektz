@@ -15,8 +15,11 @@ a:hover {color:white}
 .skip:focus {transform:none}
 .masthead {position:relative;z-index:2;background:#151515;border-bottom:1px solid #292623}
 .head-inner {position:relative;max-width:70rem;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 1.4rem}
-.brand {display:block;flex:0 0 9rem;height:4.25rem;overflow:hidden}
-.brand img {display:block;width:auto;height:100%;max-width:none;transform:translateX(-7%)}
+.brand {display:flex;flex:none;align-items:center;justify-content:space-between;height:4.25rem;aspect-ratio:1052/347}
+/* Match the two circles and their spacing in the original 1280 × 347 banner. */
+.brand-pair {height:100%;aspect-ratio:697/347;overflow:hidden}
+.brand-pair img {display:block;width:auto;height:100%;max-width:none;transform:translateX(-7%)}
+.brand-town {display:block;height:92%;width:auto;border-radius:50%}
 #navigation {display:flex;align-items:center;gap:clamp(.65rem,1.45vw,1.45rem)}
 #navigation a {display:block;position:relative;color:var(--ink);padding:.75rem 0;text-decoration:none;font-size:.94rem;white-space:nowrap}
 #navigation a:hover, #navigation a[aria-current] {color:#e3b98b}
@@ -56,7 +59,7 @@ time {display:block;margin:0 0 .4rem;font-size:.875rem;font-weight:700;color:var
     margin-block-end:0;
   }
   .head-inner {flex-wrap:wrap;padding:.55rem 1rem;gap:0}
-  .brand {flex-basis:8.5rem;height:4rem}
+  .brand {height:4rem}
   #navigation {width:100%;display:grid;gap:0}
   #navigation a {padding:.63rem .85rem;border-top:1px solid #37332f}
   #navigation a[aria-current]::after {display:none}
