@@ -9,7 +9,7 @@
   <link rel="stylesheet" href="{{ '/assets/web.css' | relativeTo(page.url) }}">
   <script src="{{ '/assets/menu.js' | relativeTo(page.url) }}" defer></script>
 </head>
-<body>
+<body{% if kind == "welcome" %} class="welcome"{% endif %}>
 <a class="skip" href="#obsah">{{ 'Skip to content' if lang == 'en' else 'Preskočiť na obsah' }}</a>
 <header class="masthead">
   <div class="head-inner">
