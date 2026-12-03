@@ -22,8 +22,8 @@
 <a class="skip" href="#obsah">{{ ui.skip }}</a>
 <header class="masthead">
   <div class="head-inner">
-    <a class="brand" href="{{ home[2] }}" aria-label="Projekt:Z · {{ home[1] }}"><img src="/assets/banner.png" alt="Projekt:Z" width="1280" height="347"></a>
-    <button class="toggle" type="button" aria-expanded="false" aria-controls="navigation" hidden><span class="bars" aria-hidden="true"></span>{{ "Menu" if lang in ["sk","en","fr","de"] else ui.menu }}</button>
+    <a class="brand" href="/" aria-label="Projekt:Z · {{ ui.languages }}"><img src="/assets/banner.png" alt="" width="1280" height="347"></a>
+    <button class="toggle" type="button" aria-label="{{ ui.menu }}" aria-expanded="false" aria-controls="navigation" hidden><span class="bars" aria-hidden="true"></span></button>
     <nav id="navigation" aria-label="{{ ui.menu }}">
       {% for key, label, href in navigation[lang] %}
       <a href="{{ href }}"{% if key == current %} aria-current="{{ 'location' if kind == 'article' else 'page' }}"{% endif %}>{{ label }}</a>
@@ -37,7 +37,7 @@
     {% if kind == "intro" %}<article class="panel reading">{{ content | safe }}</article>{% endif %}
     {% include "jazyky.njk" %}
   {% else %}
-    <nav class="breadcrumbs" aria-label="{{ ui.menu }}"><a href="{{ home[2] }}">{{ home[1] }}</a><span aria-hidden="true">›</span>{{ heading | escape }}</nav>
+    <nav class="breadcrumbs" aria-label="{{ ui.menu }}"><a href="{{ home[2] }}">{{ home[1] }}</a><span aria-hidden="true">›</span>{% if kind == "article" %}<span class="article-crumb">{{ heading | escape }}</span>{% else %}{{ heading | escape }}{% endif %}</nav>
     <article class="panel">
       <h1 class="article-title">{{ heading | escape }}</h1>
       <div class="reading">

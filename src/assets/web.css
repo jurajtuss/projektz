@@ -35,7 +35,8 @@ a:hover {color:white}
 .reading blockquote::before {content:"“";position:absolute;left:1.15rem;top:.2rem;color:#ddc5a7;font:3rem Georgia,serif}
 .reading .signature {text-align:right}
 .breadcrumbs {margin:1.15rem 0;padding:.76rem clamp(1rem,3vw,1.85rem);display:flex;align-items:baseline;gap:.55rem;flex-wrap:wrap;font-size:.88rem}
-.article-title {margin:0;text-align:center;padding:1.12rem .75rem;background:#61472f;font-weight:400;font-size:clamp(1.17rem,2vw,1.46rem);text-transform:uppercase;line-height:1.4}
+.article-title {margin:0;text-align:center;padding:1.12rem .75rem;background:#61472f;font-weight:400;font-size:clamp(1.17rem,2vw,1.46rem);line-height:1.4}
+.article-title,.article-crumb,.entry h2 {text-transform:uppercase;overflow-wrap:anywhere}
 time {display:block;margin:0 0 .4rem;font-size:.875rem;font-weight:700;color:var(--muted)}
 .article-actions {margin-top:1.8rem;padding-top:1rem;border-top:1px solid #49423c;display:flex;gap:1.5rem;flex-wrap:wrap}
 .footer {margin-block:2.35rem;background:var(--footer);padding:1.1rem 1.2rem 1.6rem;text-align:center}
@@ -61,7 +62,7 @@ time {display:block;margin:0 0 .4rem;font-size:.875rem;font-weight:700;color:var
   #navigation {width:100%;display:grid;gap:0}
   #navigation a {padding:.63rem .85rem;border-top:1px solid #37332f}
   #navigation a[aria-current]::after {display:none}
-  .has-menu .toggle {display:inline-flex;align-items:center;gap:.5rem;min-height:2.75rem;padding:.45rem .8rem;border:1px solid #9a7958;border-radius:4px;background:#5b422d;color:white;font:inherit;cursor:pointer}
+  .has-menu .toggle {display:inline-grid;place-items:center;width:2.75rem;height:2.75rem;padding:0;border:1px solid #9a7958;border-radius:4px;background:#5b422d;color:white;cursor:pointer}
   .bars {position:relative;display:block;width:1.05rem;height:2px;background:currentColor;box-shadow:0 -.32rem currentColor,0 .32rem currentColor}
   .has-menu #navigation {display:none;position:absolute;top:100%;inset-inline:1rem;width:auto;max-height:75vh;overflow:auto;background:#181716;box-shadow:0 .35rem 1rem #0009}
   .has-menu #navigation.is-open {display:grid}
