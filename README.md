@@ -20,7 +20,7 @@ Predvolené zostavenie používa `noindex`. Pre skúšobné štatistiky nastav v
 
 Obrázky, QR kódy, písmo a menu sa načítajú z vlastného webu. Licencia písma je v `src/assets/fonts/OFL.txt`.
 
-- Na kontaktných stránkach sa pri priblížení k mape načíta mapa Google. Vydanie s nakonfigurovanými štatistikami načíta pri zobrazení stránky Cloudflare Web Analytics.
+- Vydanie s nakonfigurovanými štatistikami načíta pri zobrazení stránky Cloudflare Web Analytics.
 - Až po kliknutí sa otvorí zverejnená hra Juraja Tušša na GitHub Pages, prehrávač YouTube, cieľ podpory (PayPal alebo Ko-fi), zdieľanie alebo e-mailový klient. Hra spravuje vlastné uložené pozície a vlastné meranie.
 - Formulár registrácie, rubrika Audio a vyhľadávanie sú vyradené. Chýbajúce adresy používajú `404.html` s navigáciou. Pôvodné presmerovania sú v `hosting/_redirects`.
 
