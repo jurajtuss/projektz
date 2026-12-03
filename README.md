@@ -23,3 +23,7 @@ Obrázky, QR kódy, písmo a menu sa načítajú z vlastného webu. Licencia pí
 - Na kontaktných stránkach sa pri priblížení k mape načíta mapa Google. Vydanie s nakonfigurovanými štatistikami načíta pri zobrazení stránky Cloudflare Web Analytics.
 - Až po kliknutí sa otvorí zverejnená hra Juraja Tušša na GitHub Pages, prehrávač YouTube, cieľ podpory (PayPal alebo Ko-fi), zdieľanie alebo e-mailový klient. Hra spravuje vlastné uložené pozície a vlastné meranie.
 - Formulár registrácie, rubrika Audio a vyhľadávanie sú vyradené. Chýbajúce adresy používajú `404.html` s navigáciou. Pôvodné presmerovania sú v `hosting/_redirects`.
+
+## Skúšobné vydanie na Cloudflare Pages
+
+Skúšobný projekt `projektz-skuska` používa priame nahratie na [projektz-skuska.pages.dev](https://projektz-skuska.pages.dev/). Zdrojovou verziou každého vydania je commit z tohto repozitára. Po zostavení s identifikátorom skúšobného merania vytvor ZIP príkazom `python3 scripts/balik_pages.py ../projektz-skuska.zip` (Python 3.9+). V Cloudflare Pages otvor `projektz-skuska → Create deployment` a nahraj tento ZIP. Pre zachovanie rovnakej skúšobnej adresy vyber vetvu prostredia **Production** tohto samostatného skúšobného projektu. Balík obsahuje statické stránky aj smerovanie všetkých pôvodných stránkovacích parametrov.
