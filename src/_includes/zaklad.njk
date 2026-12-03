@@ -6,6 +6,9 @@
   <meta name="robots" content="{{ 'index, follow' if site.production and kind != 'error' else 'noindex, nofollow' }}">
   {% if site.production and page.url == '/' %}<meta name="google-site-verification" content="wb-gjfHDrn416BjTX0e310pK30sTmkb_dQ_ouFGJp5Q">
   {% endif %}<title>{{ title | escape }}</title>
+  {% if kind == "welcome" or kind == "intro" %}<meta property="og:site_name" content="Projekt:Z">
+  <meta property="og:title" content="{{ title | escape }}">
+  {% endif -%}
   {% if kind != 'error' %}
   <meta name="description" content="{{ (description or (content | excerpt) or title) | escape }}">
   <link rel="canonical" href="{{ page.url | absolute }}">
