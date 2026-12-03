@@ -12,14 +12,16 @@ export default class {
     if (output === "/robots.txt") return site.production
       ? "User-agent: *\nAllow: /\nSitemap: " + origin + "/sitemap.xml\n" : "User-agent: *\nDisallow: /\n";
     if (output === "/_headers") return site.production ? "# Production\n" : "/*\n  X-Robots-Tag: noindex, nofollow\n";
-    const pages = collections.all.filter(p => p.data.kind && p.data.kind !== "error");
+    const pages = collections.all
+      .filter(p => p.data.kind && p.data.kind !== "error")
+      .sort((a, b) => a.url < b.url ? -1 : a.url > b.url ? 1 : 0);
     const declaration = '<?xml version="1.0" encoding="UTF-8"?>\n';
     if (output === "/sitemap.xml") {
       return declaration + '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
         pages.map(p => '<url><loc>' + url(p.url) + '</loc></url>').join("\n") + '\n</urlset>';
     }
     const articles = pages.filter(p => p.data.kind === "article").sort((a,b) =>
-      Date.parse(b.data.dateISO) - Date.parse(a.data.dateISO) || a.url.localeCompare(b.url));
+      Date.parse(b.data.dateISO) - Date.parse(a.data.dateISO));
     return declaration + '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>' +
       '<title>Projekt:Z</title><link>' + origin + '/</link><description>Projekt:Z · Články</description>' +
       '<atom:link href="' + origin + '/rss/all.xml" rel="self" type="application/rss+xml"/>' +

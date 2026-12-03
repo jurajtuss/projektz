@@ -4,7 +4,15 @@ import argparse
 import json
 from pathlib import Path
 from tempfile import TemporaryDirectory
-from zipfile import ZIP_DEFLATED, ZipFile
+from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
+
+
+def write_entry(bundle: ZipFile, name: str, content: bytes) -> None:
+    # ZIP entries use constant metadata regardless of build time and platform.
+    entry = ZipInfo(name, date_time=(1980, 1, 1, 0, 0, 0))
+    entry.create_system = 3
+    entry.external_attr = 0o100644 << 16
+    bundle.writestr(entry, content, compress_type=ZIP_DEFLATED)
 
 
 def package(root: Path, output: Path) -> None:
@@ -31,11 +39,11 @@ export default {
 """
     with TemporaryDirectory(dir=output.parent) as directory:
         archive = Path(directory) / "pages.zip"
-        with ZipFile(archive, "w", ZIP_DEFLATED) as bundle:
+        with ZipFile(archive, "w") as bundle:
             for asset in sorted(dist.rglob("*")):
                 if asset.is_file():
-                    bundle.write(asset, asset.relative_to(dist))
-            bundle.writestr("_worker.js", worker)
+                    write_entry(bundle, asset.relative_to(dist).as_posix(), asset.read_bytes())
+            write_entry(bundle, "_worker.js", worker.encode("utf-8"))
         archive.replace(output)
 
 

@@ -22,6 +22,9 @@ export default function (config) {
       if (family.some(other => other.lang === item.data.lang)) throw Error("Duplicate translation: " + key);
       family.push({ lang: item.data.lang, url: item.url });
     }
+    for (const family of Object.values(groups)) {
+      family.sort((a, b) => a.lang < b.lang ? -1 : a.lang > b.lang ? 1 : 0);
+    }
     return groups;
   });
   config.addFilter("languageUrl", (lang, key, groups) =>
