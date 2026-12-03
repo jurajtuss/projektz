@@ -9,7 +9,7 @@
     "share": "Zdieľať e-mailom",
     "open": "Otvoriť hru",
     "description": "Stavaj vlastné mestečko a rieš úlohy zo školských predmetov.",
-    "play": "Hrať na tejto stránke",
+    "play": "Hrať",
     "map": "Mapa"
   },
   "en": {
@@ -22,7 +22,7 @@
     "share": "Share by email",
     "open": "Open the game",
     "description": "Build your own town by solving challenges in school subjects.",
-    "play": "Play on this page",
+    "play": "Play",
     "map": "Map"
   },
   "ru": {
@@ -35,7 +35,7 @@
     "share": "Отправить по почте",
     "open": "Открыть игру",
     "description": "Строй свой город, решая задания по школьным предметам.",
-    "play": "Играть на этой странице",
+    "play": "Играть",
     "map": "Карта"
   },
   "zh-cn": {
@@ -48,7 +48,7 @@
     "share": "通过电子邮件分享",
     "open": "打开游戏",
     "description": "完成各个学科的挑战，建造自己的小镇。",
-    "play": "在此页面开始游戏",
+    "play": "开始游戏",
     "map": "地图"
   },
   "de": {
@@ -61,7 +61,7 @@
     "share": "Per E-Mail teilen",
     "open": "Spiel öffnen",
     "description": "Baue deine eigene Stadt, indem du Aufgaben aus verschiedenen Schulfächern löst.",
-    "play": "Auf dieser Seite spielen",
+    "play": "Spielen",
     "map": "Karte"
   },
   "fr": {
@@ -74,7 +74,7 @@
     "share": "Partager par e-mail",
     "open": "Ouvrir le jeu",
     "description": "Construis ta ville en résolvant des exercices dans différentes matières scolaires.",
-    "play": "Jouer sur cette page",
+    "play": "Jouer",
     "map": "Carte"
   },
   "hu": {
@@ -87,7 +87,7 @@
     "share": "Megosztás e-mailben",
     "open": "Játék megnyitása",
     "description": "Építs saját várost különböző tantárgyak feladatainak megoldásával.",
-    "play": "Játék ezen az oldalon",
+    "play": "Játék indítása",
     "map": "Térkép"
   }
 }

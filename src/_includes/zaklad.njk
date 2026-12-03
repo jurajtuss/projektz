@@ -50,8 +50,10 @@
         </div>
         {% elif kind == "game" %}
         <p>{{ ui.description }}</p>
-        <div class="game-actions"><button type="button" data-game="{{ site.game }}" hidden>{{ ui.play }}</button><a href="{{ site.game }}">{{ ui.open }}</a></div>
-        <div id="game" data-title="{{ ui.game }}"></div>
+        <div class="game-actions">
+          <a class="game-play" href="{{ site.game }}">{{ ui.play }}</a>
+          <a href="{{ site.game }}">{{ ui.open }}</a>
+        </div>
         {% endif %}
       </div>
     </article>
