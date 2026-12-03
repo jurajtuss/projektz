@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "include": [
+    "/archive/news/",
+    "/articles/",
+    "/clanky/",
+    "/de/clanky/",
+    "/fr/clanky/",
+    "/hu/clanky/",
+    "/ru/clanky/",
+    "/zh-cn/clanky/"
+  ],
+  "exclude": []
+}

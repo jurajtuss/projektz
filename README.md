@@ -1,13 +1,25 @@
 # Projekt:Z
-Vizuálna vzorka 02 pre migráciu projektz.sk. Zostavenie používa Eleventy a Node.js 22 alebo novší.
+
+Sedemjazykový web Juraja Tušša. Verejné adresy a obsah vychádzajú zo zálohy Projekt:Z z 3. decembra 2026. Zdrojové stránky v `src/obsah/<jazyk>/` obsahujú pôvodnú adresu, titulok, text a pri článku aj dátum. Kľúč `translationKey` spája existujúce preklady. Mapu starých adries obsahuje `mapa_adries.csv`.
+
+## Zostavenie
+
+Použi Node.js 22 alebo novší a spusti:
 
 ```sh
 npm ci
 npm run build
+npm run dev
 ```
 
-Príkaz `npm run dev` spustí lokálny náhľad. Eleventy vytvorí verejné súbory v priečinku `dist/`.
+Eleventy zapíše výstup do `dist/`. Otvor ho cez miestny server. Na Cloudflare Pages je príkaz zostavenia `npm run build` a výstupný priečinok `dist`. Adresy zoznamov s pôvodným parametrom obslúži `functions/_middleware.js` podľa `paginacia.json`. Na vyskúšanie vrátane smerovania použi Cloudflare Pages alebo Wrangler Pages Dev nad `dist/`.
 
-Vzorka obsahuje slovenskú uvítaciu stránku `/`, anglický úvod `/en/` a článok `/news/44-spolocna-bezpecnost/`. Odkazy na ďalšie rubriky otvárajú pôvodný web. Mestečko vedomostí otvára zverejnenú hru. Vzorka používa lokálne obrázky a písmo, povoľuje otvorenie rozbalených súborov cez `index.html` a má nastavené `noindex`.
+Predvolené zostavenie používa `noindex`. Pre skúšobné štatistiky nastav v prostredí `CF_ANALYTICS_PREVIEW` na verejný identifikátor samostatného skúšobného webu v Cloudflare Web Analytics. Pre ostré vydanie nastav `SITE_ENV=production` a `CF_ANALYTICS_PRODUCTION` na identifikátor pre www.projektz.sk. Ak chýba alebo je zhodný so skúšobným, ostré zostavenie sa zastaví. Používaj ručné vloženie meracieho skriptu. V prehľade príslušnej domény v Cloudflare Web Analytics možno filtrovať návštevy a zobrazenia podľa cesty vrátane `/mestecko/` a jazykových variantov. Na úpravu stránky a zostavenie ukážky bez merania prístup do účtu netreba.
 
-Zdrojom obsahu a obrazových podkladov je záloha Projekt:Z z 3. decembra 2026. Súbor `mapa_adries.csv` priraďuje overené adresy k pôvodným súborom v zálohe. Open Sans má licenciu uvedenú v `src/assets/fonts/OFL.txt`.
+## Externé služby
+
+Obrázky, QR kódy, písmo a menu sa načítajú z vlastného webu. Licencia písma je v `src/assets/fonts/OFL.txt`.
+
+- Na kontaktných stránkach sa pri priblížení k mape načíta mapa Google. Vydanie s nakonfigurovanými štatistikami načíta pri zobrazení stránky Cloudflare Web Analytics.
+- Až po kliknutí sa otvorí zverejnená hra Juraja Tušša na GitHub Pages, prehrávač YouTube, cieľ podpory (PayPal alebo Ko-fi), zdieľanie alebo e-mailový klient. Hra spravuje vlastné uložené pozície a vlastné meranie.
+- Formulár registrácie, rubrika Audio a vyhľadávanie sú vyradené. Chýbajúce adresy používajú `404.html` s navigáciou. Pôvodné presmerovania sú v `hosting/_redirects`.

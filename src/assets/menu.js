@@ -24,10 +24,40 @@ document.addEventListener("click", (e) => {
   if (!e.target.closest(".head-inner")) closeMenu();
 });
 mobile.addEventListener("change", closeMenu);
-if (location.protocol === "file:") {
-  for (const link of document.links) {
-    if (link.protocol === "file:" && link.pathname.endsWith("/") && !link.hash) {
-      link.href += "index.html";
-    }
-  }
+const gameButton = document.querySelector("[data-game]");
+if (gameButton) {
+  gameButton.hidden = false;
+  gameButton.addEventListener("click", () => {
+    const container = document.querySelector("#game");
+    const frame = document.createElement("iframe");
+    frame.src = gameButton.dataset.game;
+    frame.title = container.dataset.title;
+    frame.allowFullscreen = true;
+    container.appendChild(frame);
+    frame.focus();
+    gameButton.hidden = true;
+  }, { once: true });
+}
+
+// Keep each original video link usable. Contact the player only on request.
+const players = new Set();
+for (const link of document.querySelectorAll(".reading a[href]")) {
+  const url = new URL(link.href);
+  const id = url.hostname === "youtu.be" ? url.pathname.slice(1) :
+    ["www.youtube.com", "youtube.com"].includes(url.hostname) ? url.searchParams.get("v") : null;
+  if (!id || !/^[\w-]{11}$/.test(id) || players.has(id)) continue;
+  players.add(id);
+  const button = document.createElement("button");
+  button.type = "button";
+  button.className = "video-play";
+  button.textContent = "▶ YouTube";
+  link.after(" ", button);
+  button.addEventListener("click", () => {
+    const frame = document.createElement("iframe");
+    frame.className = "video-player";
+    frame.src = "https://www.youtube-nocookie.com/embed/" + id;
+    frame.title = "YouTube · " + document.title;
+    frame.allowFullscreen = true;
+    button.replaceWith(frame);
+  }, { once: true });
 }

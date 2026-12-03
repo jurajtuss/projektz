@@ -1,0 +1,75 @@
+{
+  "/archive/news/": {
+    "key": "newscbm_545569",
+    "offsets": [
+      10,
+      20,
+      30,
+      40,
+      50
+    ]
+  },
+  "/articles/": {
+    "key": "newscbm_238715",
+    "offsets": [
+      10,
+      20,
+      30,
+      40
+    ]
+  },
+  "/clanky/": {
+    "key": "newscbm_979724",
+    "offsets": [
+      10,
+      20,
+      30,
+      40
+    ]
+  },
+  "/de/clanky/": {
+    "key": "newscbm_984772",
+    "offsets": [
+      10,
+      20,
+      30,
+      40
+    ]
+  },
+  "/fr/clanky/": {
+    "key": "newscbm_786608",
+    "offsets": [
+      10,
+      20,
+      30,
+      40
+    ]
+  },
+  "/hu/clanky/": {
+    "key": "newscbm_982522",
+    "offsets": [
+      10,
+      20,
+      30,
+      40
+    ]
+  },
+  "/ru/clanky/": {
+    "key": "newscbm_52255",
+    "offsets": [
+      10,
+      20,
+      30,
+      40
+    ]
+  },
+  "/zh-cn/clanky/": {
+    "key": "newscbm_356834",
+    "offsets": [
+      10,
+      20,
+      30,
+      40
+    ]
+  }
+}

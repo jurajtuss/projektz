@@ -1,11 +1,30 @@
-import path from "node:path";
+import { decodeHTML } from "entities";
+const domain = "https://www.projektz.sk";
 
 export default function (config) {
   config.addPassthroughCopy("src/assets");
-  config.addFilter("relativeTo", (target, current) => {
-    if (!target.startsWith("/")) return target;
-    const relative = path.posix.relative(current, target) || ".";
-    return target.endsWith("/") ? relative + "/" : relative;
+  for (const rule of ["_redirects", "_routes.json"]) {
+    config.addPassthroughCopy({["hosting/" + rule]: rule});
+  }
+  config.addFilter("absolute", path => new URL(path, domain).href);
+  config.addFilter("excerpt", html => {
+    const text = decodeHTML(String(html || "").replace(/<[^>]*>/g, " ")).replace(/\s+/g, " ").trim();
+    if (Array.from(text).length <= 155) return text;
+    const short = Array.from(text).slice(0, 154).join("");
+    return (short.replace(/\s+\S{0,18}$/, "") || short) + "…";
   });
-  return { dir: { input: "src", includes: "_includes", output: "dist" } };
+  config.addCollection("translations", api => {
+    const groups = {};
+    for (const item of api.getAll()) {
+      const key = item.data.translationKey;
+      if (!key) continue;
+      const family = groups[key] ??= [];
+      if (family.some(other => other.lang === item.data.lang)) throw Error("Duplicate translation: " + key);
+      family.push({ lang: item.data.lang, url: item.url });
+    }
+    return groups;
+  });
+  config.addFilter("languageUrl", (lang, key, groups) =>
+    groups[key]?.find(item => item.lang === lang)?.url || (lang === "sk" ? "/uvod/" : "/" + lang + "/"));
+  return { htmlTemplateEngine: false, dir: { input: "src", includes: "_includes", output: "dist" } };
 }

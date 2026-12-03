@@ -1,0 +1,93 @@
+{
+  "sk": {
+    "name": "Slovenčina",
+    "game": "Mestečko vedomostí",
+    "skip": "Preskočiť na obsah",
+    "menu": "Hlavné menu",
+    "languages": "Jazyky",
+    "back": "Späť",
+    "share": "Zdieľať e-mailom",
+    "open": "Otvoriť hru",
+    "description": "Stavaj vlastné mestečko a rieš úlohy zo školských predmetov.",
+    "play": "Hrať na tejto stránke",
+    "map": "Mapa"
+  },
+  "en": {
+    "name": "English",
+    "game": "Know It Town",
+    "skip": "Skip to content",
+    "menu": "Main menu",
+    "languages": "Languages",
+    "back": "Back",
+    "share": "Share by email",
+    "open": "Open the game",
+    "description": "Build your own town by solving challenges in school subjects.",
+    "play": "Play on this page",
+    "map": "Map"
+  },
+  "ru": {
+    "name": "Русский",
+    "game": "Город знаний",
+    "skip": "К содержанию",
+    "menu": "Главное меню",
+    "languages": "Языки",
+    "back": "Назад",
+    "share": "Отправить по почте",
+    "open": "Открыть игру",
+    "description": "Строй свой город, решая задания по школьным предметам.",
+    "play": "Играть на этой странице",
+    "map": "Карта"
+  },
+  "zh-cn": {
+    "name": "中文（简体）",
+    "game": "知识小镇",
+    "skip": "跳到内容",
+    "menu": "主菜单",
+    "languages": "语言",
+    "back": "返回",
+    "share": "通过电子邮件分享",
+    "open": "打开游戏",
+    "description": "完成各个学科的挑战，建造自己的小镇。",
+    "play": "在此页面开始游戏",
+    "map": "地图"
+  },
+  "de": {
+    "name": "Deutsch",
+    "game": "Stadt des Wissens",
+    "skip": "Zum Inhalt",
+    "menu": "Hauptmenü",
+    "languages": "Sprachen",
+    "back": "Zurück",
+    "share": "Per E-Mail teilen",
+    "open": "Spiel öffnen",
+    "description": "Baue deine eigene Stadt, indem du Aufgaben aus verschiedenen Schulfächern löst.",
+    "play": "Auf dieser Seite spielen",
+    "map": "Karte"
+  },
+  "fr": {
+    "name": "Français",
+    "game": "La ville du savoir",
+    "skip": "Aller au contenu",
+    "menu": "Menu principal",
+    "languages": "Langues",
+    "back": "Retour",
+    "share": "Partager par e-mail",
+    "open": "Ouvrir le jeu",
+    "description": "Construis ta ville en résolvant des exercices dans différentes matières scolaires.",
+    "play": "Jouer sur cette page",
+    "map": "Carte"
+  },
+  "hu": {
+    "name": "Magyar",
+    "game": "A tudás városa",
+    "skip": "Ugrás a tartalomhoz",
+    "menu": "Főmenü",
+    "languages": "Nyelvek",
+    "back": "Vissza",
+    "share": "Megosztás e-mailben",
+    "open": "Játék megnyitása",
+    "description": "Építs saját várost különböző tantárgyak feladatainak megoldásával.",
+    "play": "Játék ezen az oldalon",
+    "map": "Térkép"
+  }
+}
