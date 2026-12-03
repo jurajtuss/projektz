@@ -37,7 +37,12 @@
 <main id="obsah" class="wrap" tabindex="-1">
   {% if kind == "welcome" or kind == "intro" %}
     <h1 class="project-name">PROJEKT:Z</h1>
-    {% if kind == "intro" %}<article class="panel reading">{{ content | safe }}</article>{% endif %}
+    {% if kind == "intro" %}<article class="panel reading">{{ content | safe }}</article>{% else %}
+    <ul class="language-prompt" role="list">
+      {% for code, local in locales %}
+      <li lang="{{ code }}">{{ local.chooseLanguage }}</li>
+      {% endfor %}
+    </ul>{% endif %}
   {% else %}
     <nav class="breadcrumbs" aria-label="{{ ui.menu }}"><a href="{{ home[2] }}">{{ home[1] }}</a><span aria-hidden="true">›</span>{% if kind == "article" %}<span class="article-crumb">{{ heading | escape }}</span>{% else %}{{ heading | escape }}{% endif %}</nav>
     <article class="panel">

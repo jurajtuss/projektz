@@ -27,6 +27,20 @@ a:hover {color:white}
 .toggle {display:none}
 .wrap {width:min(60rem,calc(100% - 2rem));margin-inline:auto}
 .project-name {margin:0;text-align:center;color:#fff;padding:clamp(3rem,7.8vw,7.25rem) .5rem clamp(2.55rem,4.8vw,4.4rem);font:700 clamp(2.65rem,5.25vw,3.5rem)/1.12 Arial,sans-serif;letter-spacing:-.035em}
+.welcome .project-name {padding-bottom:1rem}
+.language-prompt {
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:.35rem 1.5rem;
+  max-width:46rem;
+  margin:0 auto;
+  padding:0 1rem 1.25rem;
+  list-style:none;
+  color:#fff;
+  text-align:center;
+  text-shadow:0 1px 4px #000,0 0 8px #000;
+}
 .panel,.breadcrumbs {background:var(--panel)}
 .reading {padding:clamp(1rem,3.1vw,2rem);overflow-wrap:anywhere}
 .reading p {margin:0 0 1.2em}
