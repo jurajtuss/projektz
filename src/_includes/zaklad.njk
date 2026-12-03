@@ -35,7 +35,6 @@
   {% if kind == "welcome" or kind == "intro" %}
     <h1 class="project-name">PROJEKT:Z</h1>
     {% if kind == "intro" %}<article class="panel reading">{{ content | safe }}</article>{% endif %}
-    {% include "jazyky.njk" %}
   {% else %}
     <nav class="breadcrumbs" aria-label="{{ ui.menu }}"><a href="{{ home[2] }}">{{ home[1] }}</a><span aria-hidden="true">›</span>{% if kind == "article" %}<span class="article-crumb">{{ heading | escape }}</span>{% else %}{{ heading | escape }}{% endif %}</nav>
     <article class="panel">
@@ -49,15 +48,14 @@
           <a href="https://twitter.com/intent/tweet?url={{ page.url | absolute | urlencode }}&amp;text={{ heading | urlencode }}" rel="noopener">X</a>
         </div>
         {% elif kind == "game" %}
-        <p>{{ ui.description }}</p>
-        <div class="game-actions">
-          <a class="game-play" href="{{ site.game }}">{{ ui.play }}</a>
-          <a href="{{ site.game }}">{{ ui.open }}</a>
+        <div class="game-intro">
+          <p>{{ ui.description }}</p>
+          <img src="/assets/mestecko-vedomosti.webp" alt="{{ ui.gameImage }}" width="1536" height="848">
+          <a class="game-play" href="{{ site.game }}"><span aria-hidden="true">▶</span> {{ ui.play }}</a>
         </div>
         {% endif %}
       </div>
     </article>
-    {% if kind != 'article' %}{% include "jazyky.njk" %}{% endif %}
   {% endif %}
 </main>
 <footer class="wrap footer">

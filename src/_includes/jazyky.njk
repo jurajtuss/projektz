@@ -1,5 +1,0 @@
-<nav class="languages" aria-label="{{ ui.languages }}">
-  {% for code, local in locales %}
-    <a lang="{{ code }}" hreflang="{{ code }}" href="{{ code | languageUrl(translationKey, collections.translations) }}">{{ local.name }}</a>
-  {% endfor %}
-</nav>

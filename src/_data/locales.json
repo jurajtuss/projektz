@@ -7,9 +7,9 @@
     "languages": "Jazyky",
     "back": "Späť",
     "share": "Zdieľať e-mailom",
-    "open": "Otvoriť hru",
+    "gameImage": "Ostrov Mestečka vedomostí s fontánou, štadiónom a majákom.",
     "description": "Stavaj vlastné mestečko a rieš úlohy zo školských predmetov.",
-    "play": "Hrať",
+    "play": "Hraj",
     "map": "Mapa"
   },
   "en": {
@@ -20,7 +20,7 @@
     "languages": "Languages",
     "back": "Back",
     "share": "Share by email",
-    "open": "Open the game",
+    "gameImage": "The Know-It Town island with its fountain, stadium and lighthouse.",
     "description": "Build your own town by solving challenges in school subjects.",
     "play": "Play",
     "map": "Map"
@@ -33,7 +33,7 @@
     "languages": "Языки",
     "back": "Назад",
     "share": "Отправить по почте",
-    "open": "Открыть игру",
+    "gameImage": "Остров Города знаний с фонтаном, стадионом и маяком.",
     "description": "Строй свой город, решая задания по школьным предметам.",
     "play": "Играть",
     "map": "Карта"
@@ -46,7 +46,7 @@
     "languages": "语言",
     "back": "返回",
     "share": "通过电子邮件分享",
-    "open": "打开游戏",
+    "gameImage": "知识小镇所在的岛屿，岛上有喷泉、体育场和灯塔。",
     "description": "完成各个学科的挑战，建造自己的小镇。",
     "play": "开始游戏",
     "map": "地图"
@@ -59,7 +59,7 @@
     "languages": "Sprachen",
     "back": "Zurück",
     "share": "Per E-Mail teilen",
-    "open": "Spiel öffnen",
+    "gameImage": "Die Insel der Stadt des Wissens mit Springbrunnen, Stadion und Leuchtturm.",
     "description": "Baue deine eigene Stadt, indem du Aufgaben aus verschiedenen Schulfächern löst.",
     "play": "Spielen",
     "map": "Karte"
@@ -72,7 +72,7 @@
     "languages": "Langues",
     "back": "Retour",
     "share": "Partager par e-mail",
-    "open": "Ouvrir le jeu",
+    "gameImage": "L’île de la ville du savoir avec sa fontaine, son stade et son phare.",
     "description": "Construis ta ville en résolvant des exercices dans différentes matières scolaires.",
     "play": "Jouer",
     "map": "Carte"
@@ -85,7 +85,7 @@
     "languages": "Nyelvek",
     "back": "Vissza",
     "share": "Megosztás e-mailben",
-    "open": "Játék megnyitása",
+    "gameImage": "A tudás városának szigete szökőkúttal, stadionnal és világítótoronnyal.",
     "description": "Építs saját várost különböző tantárgyak feladatainak megoldásával.",
     "play": "Játék indítása",
     "map": "Térkép"
