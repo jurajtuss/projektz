@@ -4,7 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="{{ 'index, follow' if site.production and kind != 'error' else 'noindex, nofollow' }}">
-  <title>{{ title | escape }}</title>
+  {% if site.production and page.url == '/' %}<meta name="google-site-verification" content="wb-gjfHDrn416BjTX0e310pK30sTmkb_dQ_ouFGJp5Q">
+  {% endif %}<title>{{ title | escape }}</title>
   {% if kind != 'error' %}
   <meta name="description" content="{{ (description or (content | excerpt) or title) | escape }}">
   <link rel="canonical" href="{{ page.url | absolute }}">
