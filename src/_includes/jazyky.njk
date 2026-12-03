@@ -1,0 +1,5 @@
+<nav class="languages" aria-label="{{ 'Choose a language' if lang == 'en' else 'Výber jazyka' }}">
+  {% for code, label, href in web.languages %}
+    <a lang="{{ code }}" hreflang="{{ code }}" href="{{ href | relativeTo(page.url) }}">{{ label }}</a>
+  {% endfor %}
+</nav>
