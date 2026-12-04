@@ -9,7 +9,7 @@
     "back": "Späť",
     "share": "Zdieľať e-mailom",
     "gameImage": "Ostrov Mestečka vedomostí s fontánou, štadiónom a majákom.",
-    "description": "Stavaj vlastné mestečko a rieš úlohy zo školských predmetov.",
+    "description": "Stavaj vlastné mestečko a rieš úlohy zo školských predmetov základnej školy.",
     "play": "Hraj",
     "map": "Mapa"
   },
@@ -23,7 +23,7 @@
     "back": "Back",
     "share": "Share by email",
     "gameImage": "The Know-It Town island with its fountain, stadium and lighthouse.",
-    "description": "Build your own town by solving challenges in school subjects.",
+    "description": "Build your own town and solve challenges in primary and lower secondary school subjects.",
     "play": "Play",
     "map": "Map"
   },
@@ -37,7 +37,7 @@
     "back": "Назад",
     "share": "Отправить по почте",
     "gameImage": "Остров Города знаний с фонтаном, стадионом и маяком.",
-    "description": "Строй свой город, решая задания по школьным предметам.",
+    "description": "Строй свой городок и решай задания по предметам начальной и основной школы.",
     "play": "Играть",
     "map": "Карта"
   },
@@ -51,7 +51,7 @@
     "back": "返回",
     "share": "通过电子邮件分享",
     "gameImage": "知识小镇所在的岛屿，岛上有喷泉、体育场和灯塔。",
-    "description": "完成各个学科的挑战，建造自己的小镇。",
+    "description": "建造你自己的小镇，完成小学和初中各学科的练习。",
     "play": "开始游戏",
     "map": "地图"
   },
@@ -65,7 +65,7 @@
     "back": "Zurück",
     "share": "Per E-Mail teilen",
     "gameImage": "Die Insel der Stadt des Wissens mit Springbrunnen, Stadion und Leuchtturm.",
-    "description": "Baue deine eigene Stadt, indem du Aufgaben aus verschiedenen Schulfächern löst.",
+    "description": "Baue deine eigene kleine Stadt und löse Aufgaben aus den Schulfächern der Grundschule und der Sekundarstufe I.",
     "play": "Spielen",
     "map": "Karte"
   },
@@ -79,7 +79,7 @@
     "back": "Retour",
     "share": "Partager par e-mail",
     "gameImage": "L’île de la ville du savoir avec sa fontaine, son stade et son phare.",
-    "description": "Construis ta ville en résolvant des exercices dans différentes matières scolaires.",
+    "description": "Construis ta propre petite ville et résous des exercices dans les matières de l’école primaire et du collège.",
     "play": "Jouer",
     "map": "Carte"
   },
@@ -93,7 +93,7 @@
     "back": "Vissza",
     "share": "Megosztás e-mailben",
     "gameImage": "A tudás városának szigete szökőkúttal, stadionnal és világítótoronnyal.",
-    "description": "Építs saját várost különböző tantárgyak feladatainak megoldásával.",
+    "description": "Építsd fel a saját kisvárosodat, és oldj meg feladatokat az általános iskolai tantárgyakból.",
     "play": "Játék indítása",
     "map": "Térkép"
   }
