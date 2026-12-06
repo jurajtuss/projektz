@@ -1,0 +1,10 @@
+{
+  "name": "projektz-statistiky",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "keep_vars": true,
+  "d1_databases": [{ "binding": "ARCHIV", "database_name": "projektz-statistiky" }],
+  "triggers": { "crons": ["17 */4 * * *"] }
+}
