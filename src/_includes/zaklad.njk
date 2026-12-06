@@ -53,6 +53,7 @@
     </div>
     <article class="panel reading">{{ content | safe }}</article>
     {% else %}
+    <p class="welcome-description">{{ description | escape }}</p>
     <ul class="language-prompt" role="list">
       {% for code, local in locales %}
       <li lang="{{ code }}"><a href="{{ code | languageUrl('intro', collections.translations) }}" hreflang="{{ code }}">
