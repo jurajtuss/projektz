@@ -42,7 +42,7 @@
   {% if kind == "welcome" or kind == "intro" %}
     <h1 class="project-name">PROJEKT:Z</h1>
     {% if kind == "intro" %}
-    {% set storyLang = lang if ui.startPrologue else "en" %}
+    {% set storyLang = lang if lang in (collections.translations["series-prolog"] | groupby("lang")) else "en" %}
     <div class="intro-paths panel reading">
       <p>{{ ui.aboutAuthor }}</p>
       <div class="reading-choices">
@@ -67,9 +67,6 @@
       <h1 class="article-title">{{ heading | escape }}</h1>
       <div class="reading">
         {% if kind == "article" %}<time datetime="{{ dateISO }}">{{ dateLabel }}</time>{% endif %}
-        {% if translationKey == "series" %}
-        <p class="reading-choices"><a href="{{ lang | languageUrl('series-prolog', collections.translations) }}">{{ ui.startPrologue }}</a></p>
-        {% endif %}
         {{ content | safe }}
         {% if kind == "article" %}
         {% set following = translationKey | nextReading(lang, collections.translations) %}
