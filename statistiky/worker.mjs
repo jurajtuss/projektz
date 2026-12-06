@@ -1,5 +1,6 @@
 import {ensureTable,sync} from './archiv.mjs';
 import {page} from './prehled.mjs';
+import {isOwner} from './google.mjs';
 
 const headers = {
   'Cache-Control': 'private, no-store, max-age=0',
@@ -11,9 +12,8 @@ const headers = {
 const plain = (message,status) => new Response(message,{status,headers});
 
 export default {
-  async fetch(request, env, ctx) {
-    const identity = await ctx.access?.getIdentity().catch(()=>null);
-    if (!env.OWNER_EMAIL || !identity?.email || identity.email.toLowerCase() !== env.OWNER_EMAIL.toLowerCase()) {
+  async fetch(request, env) {
+    if (!await isOwner(request, env)) {
       return plain('Táto stránka vyžaduje prihlásenie vlastníka.',403);
     }
     const url = new URL(request.url);
@@ -21,6 +21,11 @@ export default {
     if (request.method !== 'GET' && request.method !== 'HEAD') return plain('Nepodporovaná metóda.',405);
     try {
       await ensureTable(env.ARCHIV);
+      const latest = await env.ARCHIV.prepare('SELECT MAX(fetched_at) AS stamp FROM daily').first();
+      if (!latest?.stamp || Date.now() - Date.parse(latest.stamp) >= 4 * 3600000) {
+        // Keep existing graphs available if the upstream service is temporarily unavailable.
+        try { await sync(env); } catch (error) { if (!latest?.stamp) throw error; }
+      }
       const {results} = await env.ARCHIV.prepare('SELECT day, visits, views, fetched_at FROM daily ORDER BY day').all();
       return new Response(request.method === 'HEAD' ? null : page(results,url.searchParams),{headers:{
         ...headers,'Content-Type':'text/html; charset=utf-8'
