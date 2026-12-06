@@ -46,6 +46,12 @@ a:hover {color:white}
 .language-prompt a:hover,.language-prompt a:focus-visible {background:#382c21}
 .language-prompt small {display:block;font-size:.82rem;color:var(--muted)}
 .intro-paths {border-bottom:1px solid #49423c;text-align:center}
+.intro-contents {display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:.15rem 1rem;margin:0 0 1.5rem;text-align:center}
+.intro-contents span {font-weight:700}
+.intro-contents a {display:inline-block;padding:.4rem 0}
+@media (max-width:38rem) {
+  .intro-contents {flex-direction:column}
+}
 .reading-choices {display:flex;justify-content:center;align-items:stretch;gap:.65rem;flex-wrap:wrap}
 .reading-choices a {display:inline-flex;align-items:center;justify-content:center;text-align:center;min-height:2.75rem;padding:.45rem .9rem;border:1px solid #9a7958;border-radius:4px;background:#30271f;color:var(--ink);text-decoration:none}
 .reading-choices a:hover,.reading-choices a:focus-visible {background:#493b2d;text-decoration:underline}
