@@ -38,16 +38,17 @@ a:hover {color:white}
   padding:0 1rem 1.25rem;
   list-style:none;
   color:#fff;
-  text-align:start;
+  text-align:center;
 }
-.language-prompt a {display:flex;align-items:center;gap:1rem;min-height:2.75rem;padding:.36rem 1rem;border:1px solid #715a43;border-radius:4px;background:#191715;color:var(--ink);text-decoration:none}
+.language-prompt a {display:grid;grid-template-columns:minmax(1.5rem,1fr) auto minmax(1.5rem,1fr);align-items:center;gap:.75rem;min-height:2.75rem;padding:.36rem 1rem;border:1px solid #715a43;border-radius:4px;background:#191715;color:var(--ink);text-decoration:none}
+.language-prompt img {justify-self:end}
 .language-prompt a:hover,.language-prompt a:focus-visible {background:#382c21}
 .language-prompt small {display:block;font-size:.82rem;color:var(--muted)}
-.intro-paths {border-bottom:1px solid #49423c}
-.reading-choices {display:flex;align-items:stretch;gap:.65rem;flex-wrap:wrap}
-.reading-choices a {display:inline-flex;align-items:center;min-height:2.75rem;padding:.45rem .9rem;border:1px solid #9a7958;border-radius:4px;background:#30271f;color:var(--ink);text-decoration:none}
+.intro-paths {border-bottom:1px solid #49423c;text-align:center}
+.reading-choices {display:flex;justify-content:center;align-items:stretch;gap:.65rem;flex-wrap:wrap}
+.reading-choices a {display:inline-flex;align-items:center;justify-content:center;text-align:center;min-height:2.75rem;padding:.45rem .9rem;border:1px solid #9a7958;border-radius:4px;background:#30271f;color:var(--ink);text-decoration:none}
 .reading-choices a:hover,.reading-choices a:focus-visible {background:#493b2d;text-decoration:underline}
-.reading .continue-reading {margin:1.5rem 0 0}
+.reading .continue-reading {margin:1.5rem 0 0;text-align:center}
 .panel,.breadcrumbs {background:var(--panel)}
 .reading {padding:clamp(1rem,3.1vw,2rem);overflow-wrap:anywhere}
 .reading p {margin:0 0 1.2em}
@@ -60,7 +61,7 @@ a:hover {color:white}
 .article-title {margin:0;text-align:center;padding:1.12rem .75rem;background:#61472f;font-weight:400;font-size:clamp(1.17rem,2vw,1.46rem);line-height:1.4}
 .article-title,.article-crumb,.entry h2 {text-transform:uppercase;overflow-wrap:anywhere}
 time {display:block;margin:0 0 .4rem;font-size:.875rem;font-weight:700;color:var(--muted)}
-.article-actions {margin-top:1.8rem;padding-top:1rem;border-top:1px solid #49423c;display:flex;gap:1.5rem;flex-wrap:wrap}
+.article-actions {margin-top:1.8rem;padding-top:1rem;border-top:1px solid #49423c;display:flex;justify-content:center;text-align:center;gap:1.5rem;flex-wrap:wrap}
 .footer {margin-block:2.35rem;background:var(--footer);padding:1.1rem 1.2rem 1.6rem;text-align:center}
 .footer p {margin:.55rem 0 0;font-size:.92rem}
 .flags {display:flex;align-items:center;justify-content:center;flex-wrap:wrap}
@@ -82,7 +83,7 @@ time {display:block;margin:0 0 .4rem;font-size:.875rem;font-weight:700;color:var
   .head-inner {flex-wrap:wrap;padding:.55rem 1rem;gap:0}
   .brand {height:4rem}
   #navigation {width:100%;display:grid;gap:0}
-  #navigation a {padding:.63rem .85rem;border-top:1px solid #37332f}
+  #navigation a {padding:.63rem .85rem;border-top:1px solid #37332f;text-align:center}
   #navigation a[aria-current]::after {display:none}
   .has-menu .toggle {display:inline-grid;place-items:center;width:2.75rem;height:2.75rem;padding:0;border:1px solid #9a7958;border-radius:4px;background:#5b422d;color:white;cursor:pointer}
   .bars {position:relative;display:block;width:1.05rem;height:2px;background:currentColor;box-shadow:0 -.32rem currentColor,0 .32rem currentColor}
@@ -98,10 +99,10 @@ time {display:block;margin:0 0 .4rem;font-size:.875rem;font-weight:700;color:var
 }
 .reading .center {text-align:center}
 .entry {padding-block:1rem;border-bottom:1px solid #49423c}
-.entry h2 {margin:0 0 .25rem;font-size:1.2rem}
+.entry h2 {margin:0 0 .25rem;font-size:1.2rem;text-align:center}
 .entry small {color:var(--muted)}
 .entry p {margin:.4rem 0 0}
-.paging {display:flex;flex-wrap:wrap;align-items:center;gap:.75rem;margin-block:1rem}
+.paging {display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:.75rem;margin-block:1rem}
 .paging a,.paging strong {padding:.45rem .75rem}
 .map {display:block;border:0;width:100%;height:24rem;margin-block:1rem}
 .game-intro {display:grid;justify-items:center;gap:1rem;text-align:center}
