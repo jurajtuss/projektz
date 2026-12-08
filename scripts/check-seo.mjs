@@ -3,6 +3,8 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
 import { parseDocument, DomUtils } from "htmlparser2";
+import { fileURLToPath } from "node:url";
+import yaml from "js-yaml";
 import pagination from "../paginacia.json" with { type: "json" };
 import { onRequest } from "../functions/_middleware.js";
 
@@ -25,6 +27,17 @@ const unique = (map, value, id) => {
   assert(!map.has(value), id + " duplicates " + map.get(value));
   map.set(value, id);
 };
+
+const source = fileURLToPath(new URL("../src/obsah/", import.meta.url));
+const expected = new Map();
+for (const file of fs.readdirSync(source, {recursive:true}).filter(f => f.endsWith(".html"))) {
+  const raw = fs.readFileSync(path.join(source, file), "utf8");
+  const header = /^---\r?\n([\s\S]*?)\r?\n---(?:\r?\n|$)/.exec(raw);
+  assert(header, file + " has no front matter");
+  const data = yaml.load(header[1]);
+  const id = new URL(data.permalink.replace(/\/index\.html$/, "/"), origin).href;
+  unique(expected, id, {lang:data.lang, excluded:data.current === "archive" || data.noindex === true});
+}
 
 for (const item of tags(doc("sitemap.xml", true), "url")) {
   const url = text(tags(item, "loc")[0]), date = text(tags(item, "lastmod")[0]);
@@ -54,7 +67,8 @@ for (const file of fs.readdirSync(dir, {recursive:true}).sort().filter(f => f.en
   assert.equal(tags(dom,"h1").length, 1, id);
   assert.equal(h1.length,1,id);
   const heading = text(h1[0]);
-  const excluded = pathname.startsWith("/archive/news/") || (isArticle && /^21\s*[/／.、]/u.test(heading) && lang !== "en");
+  const excluded = expected.get(id)?.excluded;
+  if (!error) assert.equal(expected.get(id)?.lang, lang, id + " source language or URL");
   const robots = content("robots");
   assert.equal(robots, error ? "noindex, nofollow" : excluded ? "noindex, follow" : "index, follow", id);
   if (excluded) noindex.push(id);
@@ -139,6 +153,7 @@ for (const file of fs.readdirSync(dir, {recursive:true}).sort().filter(f => f.en
     assert(!href.startsWith("http://") && !samples.includes(href), id+" "+href);
   }
 }
+for (const id of expected.keys()) assert(pages.has(id), id + " missing from output");
 for (const [id, family] of pages) {
   for (const dest of Object.values(family)) {
     assert(sitemap.has(dest), id + " linked noindex " + dest);
