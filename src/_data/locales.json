@@ -17,7 +17,10 @@
     "readStory": "Čítať príbeh Medzi nami",
     "playTown": "Zahrať si Mestečko vedomostí",
     "nextEssay": "Ďalšia úvaha",
-    "nextChapter": "Ďalšia kapitola"
+    "nextChapter": "Ďalšia kapitola",
+    "story": "Medzi nami",
+    "notFound": "Stránka sa nenašla",
+    "browseArticles": "Prejsť na zoznam článkov"
   },
   "en": {
     "name": "English",
@@ -28,7 +31,7 @@
     "chooseLanguage": "Choose your language",
     "back": "Back",
     "share": "Share by email",
-    "gameImage": "The Know-It Town island with its fountain, stadium and lighthouse.",
+    "gameImage": "The Know It Town island with its fountain, stadium and lighthouse.",
     "description": "Build your own town and solve challenges in primary and lower secondary school subjects.",
     "play": "Play",
     "map": "Map",
@@ -37,7 +40,11 @@
     "readStory": "Read Between Us",
     "playTown": "Play Know It Town",
     "nextEssay": "Next essay",
-    "nextChapter": "Next chapter"
+    "nextChapter": "Next chapter",
+    "story": "Between Us",
+    "translationCredit": "Translated with AI assistance.",
+    "notFound": "Page not found",
+    "browseArticles": "Browse the articles"
   },
   "ru": {
     "name": "Русский",
@@ -56,7 +63,11 @@
     "readEssays": "Читать эссе",
     "readStory": "Читать «Между нами» (на английском)",
     "playTown": "Играть в «Город знаний»",
-    "nextEssay": "Следующее эссе"
+    "nextEssay": "Следующее эссе",
+    "story": "Между нами",
+    "translationCredit": "Переведено с помощью искусственного интеллекта.",
+    "notFound": "Страница не найдена",
+    "browseArticles": "Перейти к списку статей"
   },
   "zh-cn": {
     "name": "中文（简体）",
@@ -75,7 +86,11 @@
     "readEssays": "阅读随笔",
     "readStory": "阅读《我们之间》（英文版）",
     "playTown": "玩《知识小镇》",
-    "nextEssay": "下一篇随笔"
+    "nextEssay": "下一篇随笔",
+    "story": "我们之间",
+    "translationCredit": "译文在人工智能的辅助下完成。",
+    "notFound": "找不到这个页面",
+    "browseArticles": "浏览文章列表"
   },
   "de": {
     "name": "Deutsch",
@@ -90,11 +105,15 @@
     "description": "Baue deine eigene kleine Stadt und löse Aufgaben aus den Schulfächern der Grundschule und der Sekundarstufe I.",
     "play": "Spielen",
     "map": "Karte",
-    "aboutAuthor": "Ich bin Juraj Tušš. Ich schreibe Essays für Erwachsene, schreibe die Geschichte „Between Us“ und entwickle für Kinder das Spiel „Stadt des Wissens“.",
+    "aboutAuthor": "Ich bin Juraj Tušš. Ich schreibe Essays für Erwachsene, schreibe die Geschichte „Zwischen uns“ und entwickle für Kinder das Spiel „Stadt des Wissens“.",
     "readEssays": "Essays lesen",
-    "readStory": "„Between Us“ lesen (auf Englisch)",
+    "readStory": "„Zwischen uns“ lesen (auf Englisch)",
     "playTown": "Stadt des Wissens spielen",
-    "nextEssay": "Nächster Essay"
+    "nextEssay": "Nächster Essay",
+    "story": "Zwischen uns",
+    "translationCredit": "Mit Unterstützung von KI übersetzt.",
+    "notFound": "Seite nicht gefunden",
+    "browseArticles": "Zur Artikelübersicht"
   },
   "fr": {
     "name": "Français",
@@ -109,11 +128,15 @@
     "description": "Construis ta propre petite ville et résous des exercices dans les matières de l’école primaire et du collège.",
     "play": "Jouer",
     "map": "Carte",
-    "aboutAuthor": "Je m’appelle Juraj Tušš. J’écris des essais pour les adultes, j’écris le récit « Between Us » et je crée « La ville du savoir », un jeu pour les enfants.",
+    "aboutAuthor": "Je m’appelle Juraj Tušš. J’écris des essais pour les adultes, j’écris le récit « Entre nous » et je crée « La ville du savoir », un jeu pour les enfants.",
     "readEssays": "Lire les essais",
-    "readStory": "Lire « Between Us » (en anglais)",
+    "readStory": "Lire « Entre nous » (en anglais)",
     "playTown": "Jouer à La ville du savoir",
-    "nextEssay": "Essai suivant"
+    "nextEssay": "Essai suivant",
+    "story": "Entre nous",
+    "translationCredit": "Traduction réalisée avec l’aide de l’IA.",
+    "notFound": "Page introuvable",
+    "browseArticles": "Parcourir les articles"
   },
   "hu": {
     "name": "Magyar",
@@ -128,10 +151,14 @@
     "description": "Építsd fel a saját kisvárosodat, és oldj meg feladatokat az általános iskolai tantárgyakból.",
     "play": "Játék indítása",
     "map": "Térkép",
-    "aboutAuthor": "Juraj Tušš vagyok. Felnőtteknek írok esszéket, a Between Us című történetet írom, a gyerekeknek pedig A tudás városa című játékot készítem.",
+    "aboutAuthor": "Juraj Tušš vagyok. Felnőtteknek írok esszéket, a Köztünk című történetet írom, a gyerekeknek pedig A tudás városa című játékot készítem.",
     "readEssays": "Esszék olvasása",
-    "readStory": "A Between Us olvasása (angolul)",
+    "readStory": "A Köztünk olvasása (angolul)",
     "playTown": "Játék A tudás városával",
-    "nextEssay": "Következő esszé"
+    "nextEssay": "Következő esszé",
+    "story": "Köztünk",
+    "translationCredit": "A fordítás mesterséges intelligencia segítségével készült.",
+    "notFound": "Az oldal nem található",
+    "browseArticles": "Tovább a cikkekhez"
   }
 }

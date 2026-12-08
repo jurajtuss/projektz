@@ -30,6 +30,7 @@ const unique = (map, value, id) => {
 
 const source = fileURLToPath(new URL("../src/obsah/", import.meta.url));
 const expected = new Map();
+const errorPages = new Map(languages.map(lang => [lang === "sk" ? "404.html" : lang + "/404.html", lang]));
 for (const file of fs.readdirSync(source, {recursive:true}).filter(f => f.endsWith(".html"))) {
   const raw = fs.readFileSync(path.join(source, file), "utf8");
   const header = /^---\r?\n([\s\S]*?)\r?\n---(?:\r?\n|$)/.exec(raw);
@@ -62,7 +63,8 @@ for (const file of fs.readdirSync(dir, {recursive:true}).sort().filter(f => f.en
   const pathname = new URL(id).pathname;
   const home = pathname === "/" || Object.values(homes).includes(pathname);
   const isArticle = pathname.startsWith("/news/");
-  const error = file === "404.html";
+  const error = errorPages.has(file);
+  if (error) assert.equal(lang, errorPages.get(file), file);
   const h1 = tags(main,"h1");
   assert.equal(tags(dom,"h1").length, 1, id);
   assert.equal(h1.length,1,id);
@@ -153,6 +155,7 @@ for (const file of fs.readdirSync(dir, {recursive:true}).sort().filter(f => f.en
     assert(!href.startsWith("http://") && !samples.includes(href), id+" "+href);
   }
 }
+for (const file of errorPages.keys()) assert(pages.has(origin + "/" + file), file + " missing from output");
 for (const id of expected.keys()) assert(pages.has(id), id + " missing from output");
 for (const [id, family] of pages) {
   for (const dest of Object.values(family)) {

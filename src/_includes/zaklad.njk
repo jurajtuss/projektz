@@ -35,7 +35,7 @@
 <a class="skip" href="#obsah">{{ ui.skip }}</a>
 <header class="masthead">
   <div class="head-inner">
-    <a class="brand" href="/" aria-label="Projekt:Z · Medzi nami · {{ ui.game }} · {{ ui.languages }}">
+    <a class="brand" href="/" aria-label="Projekt:Z · {{ ui.story }} · {{ ui.game }} · {{ ui.languages }}">
       <span class="brand-pair"><img src="/assets/banner.webp" alt="" width="640" height="174"></span>
       <img class="brand-town" src="/assets/logo-mestecko.webp" alt="" width="384" height="384">
     </a>
@@ -105,7 +105,7 @@
   </nav>
   {% endif %}
   <p>Juraj Tušš © 1.8.2018</p>
-  <p lang="en">Translated using A.I. v1.0.23</p>
+  {% if ui.translationCredit %}<p>{{ ui.translationCredit }}</p>{% endif %}
 </footer>
 {% if site.analytics %}<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"{{ site.analytics }}"}'></script>{% endif %}
 </body>
