@@ -1,18 +1,14 @@
-import { decodeHTML } from "entities";
-const domain = "https://www.projektz.sk";
+import { absolute, indexable, pageMetadata } from "./seo/pages.js";
 
 export default function (config) {
   config.addPassthroughCopy("src/assets");
+  config.addPassthroughCopy({"src/assets/projektz.ico": "favicon.ico"});
   for (const rule of ["_redirects", "_routes.json"]) {
     config.addPassthroughCopy({["hosting/" + rule]: rule});
   }
-  config.addFilter("absolute", path => new URL(path, domain).href);
-  config.addFilter("excerpt", html => {
-    const text = decodeHTML(String(html || "").replace(/<[^>]*>/g, " ")).replace(/\s+/g, " ").trim();
-    if (Array.from(text).length <= 155) return text;
-    const short = Array.from(text).slice(0, 154).join("");
-    return (short.replace(/\s+\S{0,18}$/, "") || short) + "…";
-  });
+  config.addWatchTarget("./seo/");
+  config.addFilter("absolute", absolute);
+  config.addFilter("pageMetadata", pageMetadata);
   config.addCollection("translations", api => {
     const groups = {};
     for (const item of api.getAll()) {
@@ -20,7 +16,7 @@ export default function (config) {
       if (!key) continue;
       const family = groups[key] ??= [];
       if (family.some(other => other.lang === item.data.lang)) throw Error("Duplicate translation: " + key);
-      family.push({ lang: item.data.lang, url: item.url, heading: item.data.heading });
+      family.push({ lang: item.data.lang, url: item.url, heading: item.data.heading, indexable: indexable(item.data) });
     }
     for (const family of Object.values(groups)) {
       family.sort((a, b) => a.lang < b.lang ? -1 : a.lang > b.lang ? 1 : 0);
@@ -28,7 +24,7 @@ export default function (config) {
     return groups;
   });
   config.addFilter("languageUrl", (lang, key, groups) =>
-    groups[key]?.find(item => item.lang === lang)?.url || (lang === "sk" ? "/uvod/" : "/" + lang + "/"));
+    groups[key]?.find(item => item.lang === lang && item.indexable)?.url || (lang === "sk" ? "/uvod/" : "/" + lang + "/"));
   config.addFilter("nextReading", (key, lang, groups) => {
     const part = /^(articles|series)-(\d+|prolog)$/.exec(key || "");
     if (!part) return;

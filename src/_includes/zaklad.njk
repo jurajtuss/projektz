@@ -3,25 +3,34 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="{{ 'index, follow' if site.production and kind != 'error' else 'noindex, nofollow' }}">
-  {% if site.production and page.url == '/' %}<meta name="google-site-verification" content="wb-gjfHDrn416BjTX0e310pK30sTmkb_dQ_ouFGJp5Q">
-  {% endif %}<title>{{ title | escape }}</title>
-  {% if kind == "welcome" or kind == "intro" %}<meta property="og:site_name" content="Projekt:Z">
-  <meta property="og:title" content="{{ title | escape }}">
-  {% endif -%}
-  {% if kind != 'error' %}
-  <meta name="description" content="{{ (description or (content | excerpt) or title) | escape }}">
-  <link rel="canonical" href="{{ page.url | absolute }}">
-  {% if translationKey %}{% for other in collections.translations[translationKey] %}
-  <link rel="alternate" hreflang="{{ other.lang }}" href="{{ other.url | absolute }}">
-  {% endfor %}{% endif %}{% endif %}
+  {% set ui = locales[lang] %}
+  {% set seo = {lang:lang, kind:kind, current:current, page:page, title:title, heading:heading, description:description, dateISO:dateISO, translationKey:translationKey, noindex:noindex, site:site} | pageMetadata(content, collections.translations, ui) %}
+  <meta name="robots" content="{{ seo.robots }}">
+  {% if site.production and page.url == '/' %}<meta name="google-site-verification" content="wb-gjfHDrn416BjTX0e310pK30sTmkb_dQ_ouFGJp5Q">{% endif %}
+  <title>{{ seo.title | escape }}</title>
+  <meta name="description" content="{{ seo.description | escape }}">
+  {% if kind != 'error' %}<link rel="canonical" href="{{ seo.url | escape }}">
+  {% for other in seo.alternates %}<link rel="alternate" hreflang="{{ other.lang }}" href="{{ other.url | absolute | escape }}">
+  {% endfor %}{% endif %}
+  <meta property="og:site_name" content="Projekt:Z">
+  <meta property="og:title" content="{{ seo.title | escape }}">
+  <meta property="og:description" content="{{ seo.description | escape }}">
+  <meta property="og:url" content="{{ seo.url | escape }}">
+  <meta property="og:type" content="{{ seo.type }}">
+  <meta property="og:locale" content="{{ seo.locale }}">
+  <meta property="og:image" content="{{ seo.image | escape }}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ seo.title | escape }}">
+  <meta name="twitter:description" content="{{ seo.description | escape }}">
+  <meta name="twitter:image" content="{{ seo.image | escape }}">
+  {% if seo.schema %}<script type="application/ld+json">{{ seo.schema | safe }}</script>{% endif %}
   <link rel="alternate" type="application/rss+xml" title="Projekt:Z RSS" href="/rss/all.xml">
   <link rel="icon" href="/assets/projektz.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
   <link rel="stylesheet" href="/assets/web.css">
   <script src="/assets/menu.js" defer></script>
 </head>
 <body{% if kind == "welcome" %} class="welcome"{% endif %}>
-{% set ui = locales[lang] %}
 {% set home = navigation[lang][0] %}
 <a class="skip" href="#obsah">{{ ui.skip }}</a>
 <header class="masthead">
@@ -40,7 +49,8 @@
 </header>
 <main id="obsah" class="wrap" tabindex="-1">
   {% if kind == "welcome" or kind == "intro" %}
-    <h1 class="project-name">PROJEKT:Z</h1>
+    <div class="project-name">PROJEKT:Z</div>
+    <h1 class="intro-heading">{{ seo.homeHeading | escape }}</h1>
     {% if kind == "intro" %}
     {% set storyLang = lang if lang in (collections.translations["series-prolog"] | groupby("lang")) else "en" %}
     <div class="intro-paths panel reading">
@@ -51,7 +61,7 @@
         <a href="{{ lang | languageUrl('game', collections.translations) }}">{{ ui.playTown }}</a>
       </div>
     </div>
-    <article class="panel reading">{{ content | safe }}</article>
+    <article class="panel reading">{{ seo.html | safe }}</article>
     {% else %}
     <ul class="language-prompt" role="list">
       {% for code, local in locales %}
@@ -67,7 +77,7 @@
       <h1 class="article-title">{{ heading | escape }}</h1>
       <div class="reading">
         {% if kind == "article" %}<time datetime="{{ dateISO }}">{{ dateLabel }}</time>{% endif %}
-        {{ content | safe }}
+        {{ seo.html | safe }}
         {% if kind == "article" %}
         {% set following = translationKey | nextReading(lang, collections.translations) %}
         {% if following %}<p class="continue-reading"><a rel="next" href="{{ following.url }}">{{ ui.nextChapter if current == "series" else ui.nextEssay }} · {{ following.heading | escape }}</a></p>{% endif %}
@@ -90,7 +100,7 @@
   {% if kind != "welcome" %}
   <nav class="flags" aria-label="{{ ui.languages }}">
     {% for code, local in locales %}
-    <a href="{{ code | languageUrl(translationKey, collections.translations) }}" lang="{{ code }}" hreflang="{{ code }}" aria-label="{{ local.name }}" title="{{ local.name }}"><img src="/assets/flags/{{ code }}.png" alt="" width="18" height="12"></a>
+    <a href="{{ code | languageUrl(translationKey, collections.translations) }}" lang="{{ code }}" hreflang="{{ code }}" aria-label="{{ local.name }}" title="{{ local.name }}"><img src="/assets/flags/{{ code }}.png" alt="" width="18" height="12" loading="lazy"></a>
     {% endfor %}
   </nav>
   {% endif %}

@@ -1,0 +1,704 @@
+{
+  "/assets/media/1-2025746db0.jpg": {
+    "width": 1280,
+    "height": 462,
+    "alt": {
+      "sk": "Biele vtáky vzlietajúce z trávy",
+      "en": "White birds rising from the grass",
+      "de": "Weiße Vögel steigen aus dem Gras auf",
+      "fr": "Des oiseaux blancs s’envolent de l’herbe",
+      "hu": "Fehér madarak szállnak fel a fűből",
+      "ru": "Белые птицы взлетают из травы",
+      "zh-cn": "从草丛中飞起的白鸟"
+    }
+  },
+  "/assets/media/10-5404690bf1.jpg": {
+    "width": 1280,
+    "height": 462,
+    "alt": {
+      "sk": "Trojuholník uprostred kruhu",
+      "en": "Triangle within a circle",
+      "de": "Dreieck in einem Kreis",
+      "fr": "Triangle au centre d’un cercle",
+      "hu": "Háromszög egy körben",
+      "ru": "Треугольник внутри круга",
+      "zh-cn": "圆中的三角形"
+    }
+  },
+  "/assets/media/11-cef027b50d.jpg": {
+    "width": 1280,
+    "height": 462,
+    "alt": {
+      "sk": "Tvár vystupujúca z núl a jednotiek",
+      "en": "A face emerging from zeroes and ones",
+      "de": "Ein Gesicht aus Nullen und Einsen",
+      "fr": "Visage formé de zéros et de uns",
+      "hu": "Nullákból és egyesekből kirajzolódó arc",
+      "ru": "Лицо из нулей и единиц",
+      "zh-cn": "由零和一组成的人脸"
+    }
+  },
+  "/assets/media/12-a3a9083f21.jpg": {
+    "width": 1280,
+    "height": 462,
+    "alt": {
+      "sk": "Rečník pred davom s transparentmi",
+      "en": "A speaker faces a crowd holding placards",
+      "de": "Redner vor einer Menge mit Plakaten",
+      "fr": "Orateur face à une foule portant des pancartes",
+      "hu": "Szónok táblákat tartó tömeg előtt",
+      "ru": "Оратор перед толпой с плакатами",
+      "zh-cn": "演讲者面对举着标语的人群"
+    }
+  },
+  "/assets/media/13-d32a3658e1.jpg": {
+    "width": 1280,
+    "height": 462,
+    "alt": {
+      "sk": "Svetelné body na sieťovej guli",
+      "en": "Points of light on a mesh sphere",
+      "de": "Lichtpunkte auf einer Gitterkugel",
+      "fr": "Points lumineux sur une sphère quadrillée",
+      "hu": "Fénypontok egy hálógömbön",
+      "ru": "Светящиеся точки на сетчатой сфере",
+      "zh-cn": "网格球体上的光点"
+    }
+  },
+  "/assets/media/17-d879fedb6d.jpg": {
+    "width": 1280,
+    "height": 462,
+    "alt": {
+      "sk": "Biely nápis „Challenge“ na čiernom pozadí",
+      "en": "The word “Challenge” in white on black",
+      "de": "Weißer Schriftzug „Challenge“ auf Schwarz",
+      "fr": "Le mot « Challenge » en blanc sur fond noir",
+      "hu": "Fehér „Challenge” felirat fekete alapon",
+      "ru": "Белая надпись «Challenge» на чёрном фоне",
+      "zh-cn": "黑底白字“Challenge”"
+    }
+  },
+  "/assets/media/18-0efa5c834a.jpg": {
+    "width": 1280,
+    "height": 462,
+    "alt": {
+      "sk": "Symbol nekonečna",
+      "en": "Infinity symbol",
+      "de": "Unendlichkeitszeichen",
+      "fr": "Symbole de l’infini",
+      "hu": "A végtelen jele",
+      "ru": "Знак бесконечности",
+      "zh-cn": "无穷大符号"
+    }
+  },
+  "/assets/media/19-32d3ec52ea.jpg": {
+    "width": 1280,
+    "height": 462,
+    "alt": {
+      "sk": "Slovenský znak vedľa dvoch kriviek grafu",
+      "en": "Slovak shield beside two lines on a graph",
+      "de": "Slowakisches Wappen neben zwei Diagrammlinien",
+      "fr": "Écu slovaque à côté de deux courbes",
+      "hu": "Szlovák címer két grafikonvonal mellett",
+      "ru": "Герб Словакии рядом с двумя линиями графика",
+      "zh-cn": "斯洛伐克盾徽与两条折线"
+    }
+  },
+  "/assets/media/2-fabb538d42.jpg": {
+    "width": 1280,
+    "height": 462,
+    "alt": {
+      "sk": "Svetlo nad zakriveným obzorom Zeme",
+      "en": "Light above the curved horizon of Earth",
+      "de": "Licht über dem gekrümmten Erdhorizont",
+      "fr": "Lumière au-dessus de l’horizon courbe de la Terre",
+      "hu": "Fény a Föld ívelt horizontján",
+      "ru": "Свет над изогнутым горизонтом Земли",
+      "zh-cn": "地球弧形地平线上的亮光"
+    }
+  },
+  "/assets/media/20-9fd00cf73b.jpg": {
+    "width": 1280,
+    "height": 462,
+    "alt": {
+      "sk": "Siluety dvoch zápasníkov pri hode",
+      "en": "Silhouettes of two wrestlers during a throw",
+      "de": "Silhouetten zweier Kämpfer bei einem Wurf",
+      "fr": "Silhouettes de deux lutteurs lors d’une projection",
+      "hu": "Két birkózó körvonala dobás közben",
+      "ru": "Силуэты двух борцов во время броска",
+      "zh-cn": "两名摔跤手做投摔动作的剪影"
+    }
+  },
+  "/assets/media/20190605-130428-6c3aec132a.jpg": {
+    "width": 219,
+    "height": 450,
+    "alt": {
+      "sk": "Pivné poháre na výčape",
+      "en": "Glasses of beer at the bar",
+      "de": "Biergläser am Ausschank",
+      "fr": "Verres de bière au comptoir",
+      "hu": "Söröspoharak a söntésnél",
+      "ru": "Пивные бокалы у стойки",
+      "zh-cn": "吧台上的啤酒杯"
+    }
+  },
+  "/assets/media/21-1b36f52f50.jpg": {
+    "width": 1280,
+    "height": 462,
+    "alt": {
+      "sk": "Dva staroveké symboly vrátane egyptského anchu",
+      "en": "Two ancient symbols, including an Egyptian ankh",
+      "de": "Zwei alte Symbole, darunter ein ägyptisches Anch",
+      "fr": "Deux symboles anciens dont une croix de vie égyptienne",
+      "hu": "Két ősi jel, köztük egy egyiptomi ankh",
+      "ru": "Два древних символа, один из них египетский анх",
+      "zh-cn": "两个古老符号，其中一个是埃及生命之符"
+    }
+  },
+  "/assets/media/22-45041f2951.jpg": {
+    "width": 1280,
+    "height": 462,
+    "alt": {
+      "sk": "Lekárnička s krížom",
+      "en": "First-aid kit marked with a cross",
+      "de": "Verbandskasten mit Kreuz",
+      "fr": "Trousse de secours marquée d’une croix",
+      "hu": "Elsősegélydoboz kereszttel",
+      "ru": "Аптечка с крестом",
+      "zh-cn": "带十字标志的急救箱"
+    }
+  },
+  "/assets/media/23-77969e316e.jpg": {
+    "width": 1280,
+    "height": 462,
+    "alt": {
+      "sk": "Biely plameň na čiernom pozadí",
+      "en": "White flame on a black background",
+      "de": "Weiße Flamme auf schwarzem Grund",
+      "fr": "Flamme blanche sur fond noir",
+      "hu": "Fehér láng fekete alapon",
+      "ru": "Белое пламя на чёрном фоне",
+      "zh-cn": "黑底白色火焰"
+    }
+  },
+  "/assets/media/24-fcfb6fc3c6.jpg": {
+    "width": 1280,
+    "height": 462,
+    "alt": {
+      "sk": "Čiernobiele vyobrazenie vlajky Kazachstanu",
+      "en": "Black-and-white rendering of Kazakhstan’s flag",
+      "de": "Schwarzweiße Darstellung der Flagge Kasachstans",
+      "fr": "Drapeau du Kazakhstan en noir et blanc",
+      "hu": "Kazahsztán zászlaja fekete-fehérben",
+      "ru": "Чёрно-белое изображение флага Казахстана",
+      "zh-cn": "黑白绘制的哈萨克斯坦国旗"
+    }
+  },
+  "/assets/media/25-ce67af694f.jpg": {
+    "width": 1280,
+    "height": 462,
+    "alt": {
+      "sk": "Budova podopretá stĺpmi",
+      "en": "A building supported by columns",
+      "de": "Gebäude auf Säulen",
+      "fr": "Bâtiment soutenu par des colonnes",
+      "hu": "Oszlopokon álló épület",
+      "ru": "Здание на колоннах",
+      "zh-cn": "由石柱支撑的建筑"
+    }
+  },
+  "/assets/media/26-a8195e059e.jpg": {
+    "width": 1280,
+    "height": 462,
+    "alt": {
+      "sk": "Nápis NEWS na pozadí správ",
+      "en": "The word NEWS over a collage of headlines",
+      "de": "Schriftzug NEWS über Schlagzeilen",
+      "fr": "Le mot NEWS sur un collage de gros titres",
+      "hu": "NEWS felirat szalagcímek előtt",
+      "ru": "Слово NEWS на фоне газетных заголовков",
+      "zh-cn": "新闻标题背景上的“NEWS”字样"
+    }
+  },
+  "/assets/media/27-d72ff9ad44.jpg": {
+    "width": 1280,
+    "height": 462,
+    "alt": {
+      "sk": "Preškrtnutý hákový kríž",
+      "en": "A crossed-out swastika",
+      "de": "Ein durchgestrichenes Hakenkreuz",
+      "fr": "Une croix gammée barrée",
+      "hu": "Áthúzott horogkereszt",
+      "ru": "Перечёркнутая свастика",
+      "zh-cn": "被划掉的卐字符号"
+    }
+  },
+  "/assets/media/3-d7e9d63dc6.jpg": {
+    "width": 1280,
+    "height": 462,
+    "alt": {
+      "sk": "Oblak z drobných častí s konektorom pod ním",
+      "en": "A cloud made of small components, with a connector below",
+      "de": "Wolke aus kleinen Bauteilen mit einem Anschluss darunter",
+      "fr": "Nuage formé de composants avec un connecteur en dessous",
+      "hu": "Apró elemekből álló felhő, alatta csatlakozó",
+      "ru": "Облако из мелких деталей, под ним разъём",
+      "zh-cn": "由小零件组成的云，下方有接口"
+    }
+  },
+  "/assets/media/31-eab54db07d.jpg": {
+    "width": 1280,
+    "height": 462,
+    "alt": {
+      "sk": "Biele srdce",
+      "en": "A white heart",
+      "de": "Ein weißes Herz",
+      "fr": "Un cœur blanc",
+      "hu": "Fehér szív",
+      "ru": "Белое сердце",
+      "zh-cn": "白色心形"
+    }
+  },
+  "/assets/media/32-4c2b0f8159.jpg": {
+    "width": 1280,
+    "height": 462,
+    "alt": {
+      "sk": "Kresba hríbovitého oblaku po výbuchu",
+      "en": "Drawing of a mushroom cloud from an explosion",
+      "de": "Zeichnung einer pilzförmigen Explosionswolke",
+      "fr": "Dessin d’un nuage d’explosion en forme de champignon",
+      "hu": "Robbanás gombafelhőjének rajza",
+      "ru": "Рисунок грибовидного облака после взрыва",
+      "zh-cn": "爆炸后蘑菇云的线描图"
+    }
+  },
+  "/assets/media/33-67d0a19cc9.jpg": {
+    "width": 1280,
+    "height": 462,
+    "alt": {
+      "sk": "Futbalista pri kope do lopty",
+      "en": "A footballer kicking a ball",
+      "de": "Fußballspieler beim Schuss",
+      "fr": "Joueur de football frappant le ballon",
+      "hu": "Labdába rúgó futballista",
+      "ru": "Футболист бьёт по мячу",
+      "zh-cn": "球员踢足球的剪影"
+    }
+  },
+  "/assets/media/35-4a1ec3a009.jpg": {
+    "width": 1280,
+    "height": 462,
+    "alt": {
+      "sk": "Obrys mapy Slovenska",
+      "en": "Outline map of Slovakia",
+      "de": "Umrisskarte der Slowakei",
+      "fr": "Carte des contours de la Slovaquie",
+      "hu": "Szlovákia körvonaltérképe",
+      "ru": "Контурная карта Словакии",
+      "zh-cn": "斯洛伐克地图轮廓"
+    }
+  },
+  "/assets/media/36-ae256db491.jpg": {
+    "width": 1280,
+    "height": 462,
+    "alt": {
+      "sk": "Tri stĺpce mincí",
+      "en": "Three stacks of coins",
+      "de": "Drei Münzstapel",
+      "fr": "Trois piles de pièces",
+      "hu": "Három pénzérmeoszlop",
+      "ru": "Три стопки монет",
+      "zh-cn": "三摞硬币"
+    }
+  },
+  "/assets/media/39-b1fb8a91fc.jpg": {
+    "width": 1280,
+    "height": 462,
+    "alt": {
+      "sk": "Ukážka zdrojového kódu na čiernom pozadí",
+      "en": "A source code sample on a black background",
+      "de": "Quelltext auf schwarzem Grund",
+      "fr": "Extrait de code sur fond noir",
+      "hu": "Forráskódrészlet fekete alapon",
+      "ru": "Фрагмент программного кода на чёрном фоне",
+      "zh-cn": "黑底上的源代码片段"
+    }
+  },
+  "/assets/media/4-02fcd9f7fd.jpg": {
+    "width": 1280,
+    "height": 462,
+    "alt": {
+      "sk": "Mapa sveta cez sieť čiar",
+      "en": "World map overlaid with a grid of lines",
+      "de": "Weltkarte mit Liniennetz",
+      "fr": "Carte du monde traversée de lignes",
+      "hu": "Világtérkép vonalhálóval",
+      "ru": "Карта мира с сеткой линий",
+      "zh-cn": "带线网的世界地图"
+    }
+  },
+  "/assets/media/45-8de1702dca.jpg": {
+    "width": 1280,
+    "height": 462,
+    "alt": {
+      "sk": "Biely uzlový znak OpenAI",
+      "en": "OpenAI’s white knot emblem",
+      "de": "Weißes Knotenemblem von OpenAI",
+      "fr": "Emblème blanc en forme de nœud d’OpenAI",
+      "hu": "Az OpenAI fehér csomó alakú emblémája",
+      "ru": "Белая эмблема OpenAI в виде узла",
+      "zh-cn": "OpenAI 的白色绳结标志"
+    }
+  },
+  "/assets/media/46-2a9e67a3b7.jpg": {
+    "width": 1280,
+    "height": 462,
+    "alt": {
+      "sk": "Čiernobiely portrét muža v tieni",
+      "en": "Black-and-white portrait of a man in shadow",
+      "de": "Schwarzweißporträt eines Mannes im Schatten",
+      "fr": "Portrait en noir et blanc d’un homme dans l’ombre",
+      "hu": "Árnyékban álló férfi fekete-fehér portréja",
+      "ru": "Чёрно-белый портрет мужчины в тени",
+      "zh-cn": "阴影中的男子黑白肖像"
+    }
+  },
+  "/assets/media/5-df2fd8a1a4.jpg": {
+    "width": 1280,
+    "height": 462,
+    "alt": {
+      "sk": "Model atómu s pretínajúcimi sa dráhami",
+      "en": "Model of an atom with intersecting orbits",
+      "de": "Atommodell mit sich kreuzenden Bahnen",
+      "fr": "Modèle d’atome aux orbites croisées",
+      "hu": "Atommodell egymást metsző pályákkal",
+      "ru": "Модель атома с пересекающимися орбитами",
+      "zh-cn": "带交叉轨道的原子模型"
+    }
+  },
+  "/assets/media/53-6809608e77.jpg": {
+    "width": 1280,
+    "height": 462,
+    "alt": {
+      "sk": "Farebná ilustrácia jazdca na bielom koni",
+      "en": "Colour illustration of a rider on a white horse",
+      "de": "Farbige Illustration eines Reiters auf einem weißen Pferd",
+      "fr": "Illustration en couleur d’un cavalier sur un cheval blanc",
+      "hu": "Fehér lovon ülő lovas színes illusztrációja",
+      "ru": "Цветная иллюстрация всадника на белом коне",
+      "zh-cn": "骑白马者的彩色插画"
+    }
+  },
+  "/assets/media/54-8c1762f1ed.jpg": {
+    "width": 1280,
+    "height": 462,
+    "alt": {
+      "sk": "Štylizovaný nápis Loki",
+      "en": "Stylized lettering spelling Loki",
+      "de": "Stilisierter Schriftzug Loki",
+      "fr": "Lettrage stylisé du nom Loki",
+      "hu": "Stilizált Loki felirat",
+      "ru": "Стилизованная надпись «Локи»",
+      "zh-cn": "风格化的“Loki”字样"
+    }
+  },
+  "/assets/media/55-61f4d00b85.jpg": {
+    "width": 1280,
+    "height": 462,
+    "alt": {
+      "sk": "Číslice 20 a 25 nad sebou",
+      "en": "The numbers 20 and 25 stacked vertically",
+      "de": "Die Zahlen 20 und 25 übereinander",
+      "fr": "Les nombres 20 et 25 superposés",
+      "hu": "A 20-as és a 25-ös szám egymás fölött",
+      "ru": "Числа 20 и 25 друг над другом",
+      "zh-cn": "上下排列的数字 20 和 25"
+    }
+  },
+  "/assets/media/56-358d877d30.jpg": {
+    "width": 1280,
+    "height": 462,
+    "alt": {
+      "sk": "Biela žiarovka",
+      "en": "A white light bulb",
+      "de": "Eine weiße Glühbirne",
+      "fr": "Une ampoule blanche",
+      "hu": "Fehér villanykörte",
+      "ru": "Белая лампочка",
+      "zh-cn": "白色灯泡"
+    }
+  },
+  "/assets/media/57-45e9380522.jpg": {
+    "width": 1280,
+    "height": 462,
+    "alt": {
+      "sk": "Šikmá pečiatka s nápisom CENSORED",
+      "en": "A tilted stamp reading CENSORED",
+      "de": "Schräger Stempel mit der Aufschrift CENSORED",
+      "fr": "Tampon incliné portant le mot CENSORED",
+      "hu": "Ferde pecsét CENSORED felirattal",
+      "ru": "Косой штамп с надписью CENSORED",
+      "zh-cn": "倾斜的“CENSORED”印章"
+    }
+  },
+  "/assets/media/58-059793315c.jpg": {
+    "width": 1168,
+    "height": 784,
+    "alt": {
+      "sk": "Plochý ovál s mapou sveta",
+      "en": "A flat oval bearing a world map",
+      "de": "Flaches Oval mit Weltkarte",
+      "fr": "Ovale plat portant une carte du monde",
+      "hu": "Lapos ovális alak világtérképpel",
+      "ru": "Плоский овал с картой мира",
+      "zh-cn": "绘有世界地图的扁平椭圆"
+    }
+  },
+  "/assets/media/6-02c332eb37.jpg": {
+    "width": 1280,
+    "height": 462,
+    "alt": {
+      "sk": "Megafón a zdvihnuté päste",
+      "en": "Megaphone and raised fists",
+      "de": "Megafon und erhobene Fäuste",
+      "fr": "Mégaphone et poings levés",
+      "hu": "Megafon és felemelt öklök",
+      "ru": "Мегафон и поднятые кулаки",
+      "zh-cn": "扩音器和举起的拳头"
+    }
+  },
+  "/assets/media/8-09380554c4.jpg": {
+    "width": 1280,
+    "height": 462,
+    "alt": {
+      "sk": "Človek kričí s rukami pri hlave",
+      "en": "A person shouting with hands beside their head",
+      "de": "Eine schreiende Person mit den Händen am Kopf",
+      "fr": "Une personne qui crie, les mains près de la tête",
+      "hu": "Kiáltó ember a fejéhez emelt kezekkel",
+      "ru": "Кричащий человек с руками у головы",
+      "zh-cn": "双手举在头边呐喊的人"
+    }
+  },
+  "/assets/media/atom-a447140502.jpg": {
+    "width": 1280,
+    "height": 462,
+    "alt": {
+      "sk": "Kruh s dvomi svetlými bodmi rôznej veľkosti",
+      "en": "Circle containing two bright dots of different sizes",
+      "de": "Kreis mit zwei unterschiedlich großen Lichtpunkten",
+      "fr": "Cercle avec deux points lumineux de tailles différentes",
+      "hu": "Kör két különböző méretű fényponttal",
+      "ru": "Круг с двумя светлыми точками разного размера",
+      "zh-cn": "圆内两个大小不同的亮点"
+    }
+  },
+  "/assets/media/atom2-84882930f5.jpg": {
+    "width": 1280,
+    "height": 462,
+    "alt": {
+      "sk": "Prázdny kruh v druhom modeli atómu",
+      "en": "Empty circle in the second atomic model",
+      "de": "Leerer Kreis im zweiten Atommodell",
+      "fr": "Cercle vide du second modèle atomique",
+      "hu": "Üres kör a második atommodellben",
+      "ru": "Пустой круг во второй модели атома",
+      "zh-cn": "第二个原子模型中的空心圆"
+    }
+  },
+  "/assets/media/betweenus-b56b1d65ef.png": {
+    "width": 1280,
+    "height": 476,
+    "alt": {
+      "sk": "Obálka Between Us s dvoma deťmi a žltou postavou",
+      "en": "Between Us cover with two children and a yellow character",
+      "de": "Cover von Between Us mit zwei Kindern und einer gelben Figur",
+      "fr": "Couverture de Between Us avec deux enfants et un personnage jaune",
+      "hu": "A Between Us borítója két gyerekkel és egy sárga figurával",
+      "ru": "Обложка Between Us с двумя детьми и жёлтым персонажем",
+      "zh-cn": "《Between Us》封面上的两个孩子与黄色角色"
+    }
+  },
+  "/assets/media/fb-main2-0c24ea0917.png": {
+    "width": 1280,
+    "height": 476,
+    "alt": {
+      "sk": "Obálka Medzi nami s dvoma deťmi a žltou postavou",
+      "en": "Medzi nami cover with two children and a yellow character",
+      "de": "Titelbild von Medzi nami mit zwei Kindern und einer gelben Figur",
+      "fr": "Couverture de Medzi nami avec deux enfants et un personnage jaune",
+      "hu": "A Medzi nami borítója két gyerekkel és egy sárga figurával",
+      "ru": "Обложка Medzi nami с двумя детьми и жёлтым персонажем",
+      "zh-cn": "《Medzi nami》封面上的两个孩子与黄色角色"
+    }
+  },
+  "/assets/media/podpora5-fdf8181d5e.jpg": {
+    "width": 1000,
+    "height": 60,
+    "alt": {
+      "sk": "Rad bielych srdiečok",
+      "en": "A row of white hearts",
+      "de": "Eine Reihe weißer Herzen",
+      "fr": "Une rangée de cœurs blancs",
+      "hu": "Fehér szívek sora",
+      "ru": "Ряд белых сердец",
+      "zh-cn": "一排白色爱心"
+    }
+  },
+  "/assets/media/qr1-a9b7f40903.png": {
+    "width": 450,
+    "height": 540,
+    "alt": {
+      "sk": "QR kód pre dar cez PAY by square",
+      "en": "QR code for a PAY by square donation",
+      "de": "QR-Code für eine Spende über PAY by square",
+      "fr": "Code QR pour un don avec PAY by square",
+      "hu": "QR-kód PAY by square adományhoz",
+      "ru": "QR-код для пожертвования через PAY by square",
+      "zh-cn": "通过 PAY by square 捐款的二维码"
+    }
+  },
+  "/assets/media/qr2-7d57921ab9.png": {
+    "width": 370,
+    "height": 460,
+    "alt": {
+      "sk": "QR kód pre dar cez SEPA prevod",
+      "en": "QR code for a donation by SEPA transfer",
+      "de": "QR-Code für eine Spende per SEPA-Überweisung",
+      "fr": "Code QR pour un don par virement SEPA",
+      "hu": "QR-kód SEPA-átutalásos adományhoz",
+      "ru": "QR-код для пожертвования переводом SEPA",
+      "zh-cn": "通过 SEPA 转账捐款的二维码"
+    }
+  },
+  "/assets/media/qrcode-9205e27d9d.png": {
+    "width": 500,
+    "height": 500,
+    "alt": {
+      "sk": "QR kód pre dar cez PayPal",
+      "en": "QR code for a PayPal donation",
+      "de": "QR-Code für eine Spende über PayPal",
+      "fr": "Code QR pour un don par PayPal",
+      "hu": "QR-kód PayPal-adományhoz",
+      "ru": "QR-код для пожертвования через PayPal",
+      "zh-cn": "通过 PayPal 捐款的二维码"
+    }
+  },
+  "/assets/media/siet-ded6cf367b.jpg": {
+    "width": 1280,
+    "height": 462,
+    "alt": {
+      "sk": "Pravidelná mriežka z dotýkajúcich sa kruhov",
+      "en": "Regular grid of touching circles",
+      "de": "Regelmäßiges Raster aus sich berührenden Kreisen",
+      "fr": "Grille régulière de cercles qui se touchent",
+      "hu": "Egymást érintő körök szabályos rácsa",
+      "ru": "Регулярная сетка соприкасающихся окружностей",
+      "zh-cn": "由相切圆组成的规则网格"
+    }
+  },
+  "/assets/media/siet2-9f7f00d14a.jpg": {
+    "width": 1280,
+    "height": 462,
+    "alt": {
+      "sk": "Svetlé medzery medzi kruhmi v mriežke",
+      "en": "Bright gaps between circles in a grid",
+      "de": "Helle Zwischenräume im Kreisraster",
+      "fr": "Interstices clairs entre les cercles de la grille",
+      "hu": "Világos hézagok a körökből álló rácsban",
+      "ru": "Светлые промежутки между кругами сетки",
+      "zh-cn": "网格中圆与圆之间的明亮空隙"
+    }
+  },
+  "/assets/media/siet3-0f17614f74.jpg": {
+    "width": 1280,
+    "height": 462,
+    "alt": {
+      "sk": "Kruhová sieť prekrytá štvorcovou mriežkou",
+      "en": "Network of circles overlaid with a square grid",
+      "de": "Kreisnetz mit überlagertem Quadratraster",
+      "fr": "Réseau de cercles superposé à un quadrillage",
+      "hu": "Körháló négyzetrácsos fedéssel",
+      "ru": "Сеть окружностей с квадратной решёткой",
+      "zh-cn": "叠加方格的圆形网络"
+    }
+  },
+  "/assets/media/siet3d-f1bdcf45eb.jpg": {
+    "width": 1280,
+    "height": 462,
+    "alt": {
+      "sk": "Zhluk navzájom sa prekrývajúcich kruhov",
+      "en": "Cluster of overlapping circles",
+      "de": "Gruppe überlappender Kreise",
+      "fr": "Ensemble de cercles superposés",
+      "hu": "Egymást átfedő körök csoportja",
+      "ru": "Группа перекрывающихся окружностей",
+      "zh-cn": "一组相互重叠的圆"
+    }
+  },
+  "/assets/media/siet4-bcc07fd4df.jpg": {
+    "width": 1280,
+    "height": 462,
+    "alt": {
+      "sk": "Kolmé šípky vedené cez mriežku",
+      "en": "Perpendicular arrows running through a grid",
+      "de": "Rechtwinklige Pfeile durch ein Gitter",
+      "fr": "Flèches perpendiculaires traversant une grille",
+      "hu": "Egymásra merőleges nyilak egy rácson",
+      "ru": "Перпендикулярные стрелки на сетке",
+      "zh-cn": "穿过网格的垂直箭头"
+    }
+  },
+  "/assets/media/sietfol-564f48b2e9.jpg": {
+    "width": 1280,
+    "height": 462,
+    "alt": {
+      "sk": "Schéma kruhovej siete vedľa fotografie rytiny",
+      "en": "Circular network diagram beside a photograph of an engraving",
+      "de": "Kreisnetzdiagramm neben dem Foto einer Gravur",
+      "fr": "Schéma circulaire à côté de la photo d’une gravure",
+      "hu": "Körháló ábrája egy véset fényképe mellett",
+      "ru": "Круговая схема рядом с фотографией гравировки",
+      "zh-cn": "环形网格示意图与雕刻照片并列"
+    }
+  },
+  "/assets/media/zaver3-f83d6e9fe7.jpg": {
+    "width": 400,
+    "height": 150,
+    "alt": {
+      "sk": "Vlastnoručný podpis Juraja Tušša",
+      "en": "Handwritten signature of Juraj Tušš",
+      "de": "Handschriftliche Unterschrift von Juraj Tušš",
+      "fr": "Signature manuscrite de Juraj Tušš",
+      "hu": "Juraj Tušš kézírásos aláírása",
+      "ru": "Рукописная подпись Юрая Тушша",
+      "zh-cn": "尤拉伊·图什的亲笔签名"
+    }
+  },
+  "/assets/podpis.jpg": {
+    "width": 400,
+    "height": 200,
+    "alt": {
+      "sk": "Portrét Juraja Tušša s jeho podpisom",
+      "en": "Portrait of Juraj Tušš with his signature",
+      "de": "Porträt von Juraj Tušš mit seiner Unterschrift",
+      "fr": "Portrait de Juraj Tušš avec sa signature",
+      "hu": "Juraj Tušš arcképe az aláírásával",
+      "ru": "Портрет Юрая Тушша с его подписью",
+      "zh-cn": "尤拉伊·图什的肖像和签名"
+    }
+  },
+  "/assets/spolocna-bezpecnost.jpg": {
+    "width": 1280,
+    "height": 462,
+    "alt": {
+      "sk": "Zemeguľa vedľa prstencovej planéty na hviezdnom pozadí",
+      "en": "Earth beside a ringed planet against a starry background",
+      "de": "Erde neben einem Ringplaneten vor einem Sternenhimmel",
+      "fr": "La Terre et une planète à anneaux sur un fond étoilé",
+      "hu": "A Föld és egy gyűrűs bolygó csillagos háttér előtt",
+      "ru": "Земля рядом с кольцевой планетой на фоне звёзд",
+      "zh-cn": "星空中的地球与一颗带环行星"
+    }
+  }
+}

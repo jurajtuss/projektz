@@ -1,4 +1,5 @@
-const origin = "https://www.projektz.sk";
+import { alternates, indexable, origin } from "../seo/pages.js";
+import { lastmod } from "../seo/lastmod.js";
 const feeds = ["/sitemap.xml", "/rss/all.xml", "/robots.txt", "/_headers"];
 const xml = value => String(value).replace(/[<>&"']/g, char =>
   ({"<": "&lt;", ">": "&gt;", "&": "&amp;", '"': "&quot;", "'": "&apos;"})[char]);
@@ -13,12 +14,17 @@ export default class {
       ? "User-agent: *\nAllow: /\nSitemap: " + origin + "/sitemap.xml\n" : "User-agent: *\nDisallow: /\n";
     if (output === "/_headers") return site.production ? "# Production\n" : "/*\n  X-Robots-Tag: noindex, nofollow\n";
     const pages = collections.all
-      .filter(p => p.data.kind && p.data.kind !== "error")
+      .filter(p => p.data.kind && indexable(p.data))
       .sort((a, b) => a.url < b.url ? -1 : a.url > b.url ? 1 : 0);
     const declaration = '<?xml version="1.0" encoding="UTF-8"?>\n';
     if (output === "/sitemap.xml") {
-      return declaration + '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
-        pages.map(p => '<url><loc>' + url(p.url) + '</loc></url>').join("\n") + '\n</urlset>';
+      const entries = pages.map(p => {
+        const links = alternates(p.data, collections.translations).map(other =>
+          '<xhtml:link rel="alternate" hreflang="' + xml(other.lang) + '" href="' + url(other.url) + '"/>');
+        return '<url><loc>' + url(p.url) + '</loc><lastmod>' + lastmod(p) + '</lastmod>' + links.join("") + '</url>';
+      });
+      return declaration + '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' +
+        entries.join("\n") + '\n</urlset>';
     }
     const articles = pages.filter(p => p.data.kind === "article").sort((a,b) =>
       Date.parse(b.data.dateISO) - Date.parse(a.data.dateISO));

@@ -5,12 +5,15 @@
   "type": "module",
   "scripts": {
     "build": "eleventy",
-    "dev": "eleventy --serve"
+    "dev": "eleventy --serve",
+    "prebuild": "node --input-type=module -e \"import {rmSync} from 'node:fs'; rmSync('dist', {recursive:true, force:true})\"",
+    "check:seo": "node scripts/check-seo.mjs"
   },
   "devDependencies": {
     "@11ty/eleventy": "3.1.8"
   },
   "dependencies": {
-    "entities": "6.0.1"
+    "entities": "6.0.1",
+    "htmlparser2": "7.2.0"
   }
 }

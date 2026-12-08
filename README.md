@@ -16,6 +16,12 @@ Eleventy zapíše výstup do `dist/`. Otvor ho cez miestny server. Na Cloudflare
 
 Predvolené zostavenie používa `noindex`. Pre skúšobné štatistiky nastav v prostredí `CF_ANALYTICS_PREVIEW` na verejný identifikátor samostatného skúšobného webu v Cloudflare Web Analytics. Pre ostré vydanie nastav `SITE_ENV=production` a `CF_ANALYTICS_PRODUCTION` na verejný token z poľa `data-cf-beacon` v meracom skripte pre www.projektz.sk. Aktuálna hodnota je `07643e4cf44a4d3b905af3c9b6c1a88c`. Ak token chýba, je vyplnený jedným opakovaným znakom alebo sa zhoduje so skúšobným, ostré zostavenie sa zastaví. Používaj ručné vloženie meracieho skriptu. V prehľade príslušnej domény v Cloudflare Web Analytics možno filtrovať návštevy a zobrazenia podľa cesty vrátane `/mestecko/` a jazykových variantov. Na úpravu stránky a zostavenie ukážky bez merania prístup do účtu netreba.
 
+## Kontrola SEO
+
+Po produkčnom zostavení spusti `npm run check:seo`. Skript skontroluje aj stránky vyradené z vyhľadávania, spätné jazykové odkazy medzi HTML a sitemapou, RSS, obrázky, náhľady, štruktúrované dáta a pôvodné stránkovacie adresy.
+
+Nehotové preklady označuje v zdroji `noindex: true`. Keď je schválený celý text, odstráň príznak a zostav web. Generátor preklad opäť zahrnie do sitemapy, RSS aj jazykovej skupiny. Dátum `lastmod` čerpá z histórie obsahu a vydania spoločnej šablóny. Pri úprave bez histórie Gitu možno v zdroji uviesť `lastModified` vo formáte YYYY-MM-DD.
+
 ## Externé služby
 
 Obrázky, QR kódy, písmo a menu sa načítajú z vlastného webu. Licencia písma je v `src/assets/fonts/OFL.txt`.
