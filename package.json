@@ -8,7 +8,8 @@
     "dev": "eleventy --serve",
     "prebuild": "node --input-type=module -e \"import {rmSync} from 'node:fs'; rmSync('dist', {recursive:true, force:true})\"",
     "check:seo": "node scripts/check-seo.mjs",
-    "check:l10n": "node scripts/check-localization.mjs"
+    "check:l10n": "node scripts/check-localization.mjs",
+    "check:english": "node scripts/check-english.mjs"
   },
   "devDependencies": {
     "@11ty/eleventy": "3.1.8",
