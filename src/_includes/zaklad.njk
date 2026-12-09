@@ -30,7 +30,7 @@
   <link rel="stylesheet" href="/assets/web.css">
   <script src="/assets/menu.js" defer></script>
 </head>
-<body{% if kind == "welcome" %} class="welcome"{% elif lang == "en" and current == "articles" %} class="english-essays"{% endif %}>
+<body{% if kind == "welcome" %} class="welcome"{% elif current == "articles" and lang == "en" %} class="english-essays"{% elif current == "articles" and lang == "de" %} class="german-essays"{% endif %}>
 {% set home = navigation[lang][0] %}
 <a class="skip" href="#obsah">{{ ui.skip }}</a>
 <header class="masthead">

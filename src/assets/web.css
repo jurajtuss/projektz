@@ -61,7 +61,7 @@ a:hover {color:white}
 .breadcrumbs {margin:1.15rem 0;padding:.76rem clamp(1rem,3vw,1.85rem);display:flex;align-items:baseline;gap:.55rem;flex-wrap:wrap;font-size:.88rem}
 .article-title {margin:0;text-align:center;padding:1.12rem .75rem;background:#61472f;font-weight:400;font-size:clamp(1.17rem,2vw,1.46rem);line-height:1.4}
 .article-title,.article-crumb,.entry h2 {text-transform:uppercase;overflow-wrap:anywhere}
-.english-essays :is(.article-title,.article-crumb,.entry h2) {text-transform:none}
+:is(.english-essays,.german-essays) :is(.article-title,.article-crumb,.entry h2) {text-transform:none}
 time {display:block;margin:0 0 .4rem;font-size:.875rem;font-weight:700;color:var(--muted)}
 .article-actions {margin-top:1.8rem;padding-top:1rem;border-top:1px solid #49423c;display:flex;justify-content:center;text-align:center;gap:1.5rem;flex-wrap:wrap}
 .footer {margin-block:2.35rem;background:var(--footer);padding:1.1rem 1.2rem 1.6rem;text-align:center}
