@@ -49,7 +49,7 @@ function pageTitle(data, ui, pageNumber, languageName, groups) {
     label = number ? number + "/ " + name : heading;
     const sameHeading = groups[translationKey]?.some(other => other.lang !== lang &&
       other.heading.trim().toLowerCase() === heading.trim().toLowerCase());
-    if (sameHeading || ["6","7","39"].includes(number) || Array.from(label).length + 11 < 20) {
+    if (sameHeading || (lang === "zh-cn" && ["4","8"].includes(number)) || ["6","7","39"].includes(number) || Array.from(label).length + 11 < 20) {
       label += " – " + (current === "series" ? ui.chapter : ui.essay);
     }
     if (lang === "zh-cn" && Array.from(label).length + 11 < 20) label += " · " + languageName;

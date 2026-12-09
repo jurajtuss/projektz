@@ -40,7 +40,8 @@ for (const file of files) {
   assert.deepEqual(footer,["Juraj Tušš © 1.8.2018", ...(copy.translationCredit ? [copy.translationCredit] : [])],file);
   if (lang==="zh-cn") assertAbsent(text(first(page,"main")), ["项目：Z","项目:Z","Z计划"], file);
 }
-// Slugs inherited from Webnode must keep serving the existing articles.
+// The archive links to the current articles; old Webnode bookmarks redirect.
+const redirectLines = fs.readFileSync(path.join(dir, "_redirects"), "utf8").split(/\r?\n/);
 const chineseListings = files.filter(f => /^zh-cn\/clanky\/(?:newscbm_\d+\/\d+\/)?index\.html$/.test(f));
 let chineseExcerpts = 0;
 for (const file of chineseListings) {
@@ -50,7 +51,9 @@ for (const file of chineseListings) {
     const article = urlDoc(a.attribs.href);
     assert.equal(first(article,"html").attribs.lang,"zh-cn",a.attribs.href);
     if (/^4\s*\//.test(text(a))) {
-      assert(sitePath(a.attribs.href).includes("種"),"historical URL of the fourth essay");
+      const currentPath = "/news/4-全球化-民族与种族主义/";
+      assert.equal(sitePath(a.attribs.href), currentPath);
+      assert(redirectLines.includes(encodeURI("/news/4-全球化和種族主義/") + " " + encodeURI(currentPath) + " 301"));
       assert(!text(a).includes("種"), "traditional character in the displayed title of the fourth essay");
     }
     chineseExcerpts++;
