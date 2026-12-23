@@ -110,6 +110,9 @@ for (const lang of Object.keys(ui)) {
   }
 }
 assert.equal(chapters,8);
+const townSk=section("sk","game");
+const islandSk=all(first(townSk,"main"),"img").find(img=>img.attribs.src==="/assets/mestecko-vedomosti-sk.webp");
+assert(islandSk?.attribs.alt.includes("Mestečka vedomostí"));
 const town=section("en","game");
 const island=all(first(town,"main"),"img").find(img=>img.attribs.src==="/assets/mestecko-vedomosti.webp");
 assert(island.attribs.alt.includes(text(first(first(town,"main"),"h1"))));

@@ -88,7 +88,7 @@
         {% elif kind == "game" %}
         <div class="game-intro">
           <p>{{ ui.description }}</p>
-          <img src="/assets/mestecko-vedomosti.webp" alt="{{ ui.gameImage }}" width="1536" height="848">
+          <img src="/assets/{{ 'mestecko-vedomosti-sk.webp' if lang == 'sk' else 'mestecko-vedomosti.webp' }}" alt="{{ ui.gameImage }}" width="1536" height="848">
           <a class="game-play" href="{{ site.game }}"><span aria-hidden="true">▶</span> {{ ui.play }}</a>
         </div>
         {% endif %}
