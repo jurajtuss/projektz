@@ -1,0 +1,562 @@
+{
+  "sk": {
+    "badge": "Zadarmo · Bez reklám · Bez registrácie",
+    "trust": [
+      "1. – 9. ročník ZŠ",
+      "7 jazykov · až 6 profilov",
+      "Funguje aj offline"
+    ],
+    "featuresTitle": "Čo deti v hre nájdu",
+    "featuresLead": "Hra prepája školské učivo s postupným budovaním maľovaného ostrova, aby sa deti k precvičovaniu vracali s radosťou a bez nátlaku.",
+    "features": [
+      {
+        "icon": "📚",
+        "title": "Učivo 1. – 9. ročníka",
+        "text": "Matematika, slovenčina, angličtina, logika, prírodoveda, fyzika a chémia s inteligentným opakovaním chýb a možnosťou nastaviť vlastný ročník."
+      },
+      {
+        "icon": "🏝️",
+        "title": "Živý maľovaný 2K ostrov",
+        "text": "37 budov, 4 ročné obdobia (Leto v základe), plynulý deň, súmrak i noc, počasie a až 6 samostatných profilov na jednom zariadení."
+      },
+      {
+        "icon": "🎮",
+        "title": "5 minihier v 3D",
+        "text": "Futbal, pretekárska dráha, garáž, prístav a továrne ako odmena a spestrenie medzi blokmi učenia — prepojené so životom mestečka."
+      },
+      {
+        "icon": "🗣️",
+        "title": "7 jazykov a čítanie nahlas",
+        "text": "Rozhranie v slovenčine, angličtine, nemčine, ruštine, čínštine, japončine a hindčine. Otázky sa dajú vypočuť nahlas vrátane anglickej výslovnosti."
+      },
+      {
+        "icon": "👨‍👩‍👧",
+        "title": "Rodičovská zóna 2.0",
+        "text": "Chránená 4-miestnym PIN kódom. Týždenné štatistiky, zoznam slabých miest, jemná pripomienka prestávky a záloha celej rodiny v jednom súbore."
+      },
+      {
+        "icon": "🔒",
+        "title": "Bez reklám a súkromne",
+        "text": "Žiadne účty, heslá, vyskakovacie reklamy ani agresívne nákupy. Celý postup dieťaťa ostáva uložený priamo v prehliadači zariadenia."
+      }
+    ],
+    "parentsTitle": "Pre rodičov a školy",
+    "parentsLead": "Navrhnuté pre domáce precvičovanie aj triedne tablety. Jedno zariadenie zvládne až šesť súrodencov alebo žiakov naraz — každý má svoje mesto, ročník, jazyk aj štatistiky.",
+    "parentsItems": [
+      {
+        "title": "Jednoduché nastavenie učiva",
+        "text": "V rodičovskej zóne upravíte vek, vlastný ročník aj začiatok fyziky a chémie (6. alebo 7. ročník)."
+      },
+      {
+        "title": "Prehľad slabých miest bez stresu",
+        "text": "Namiesto „zlých známok“ vidíte konkrétne otázky, ktoré robia ťažkosti, spolu so správnou odpoveďou."
+      },
+      {
+        "title": "Zdravý čas pri obrazovke",
+        "text": "Voliteľná denná pripomienka prestávky (15 / 30 / 45 minút) dieťa priateľsky vyzve dať očiam oddych."
+      },
+      {
+        "title": "Rodinná nástenka a motivácia",
+        "text": "Denná séria učenia, rodinná nástenka viacerých profilov, prenosná záloha (.json) a zlaté majstrovské trofeje pre 37/37 stavieb."
+      }
+    ],
+    "pwaTitle": "Ako hru nainštalovať na telefón alebo tablet",
+    "pwaLead": "Hra funguje ako moderná webová aplikácia (PWA). Po prvom načítaní si ju pridáte na plochu a beží na celú obrazovku aj bez internetu.",
+    "androidTitle": "Android (Chrome)",
+    "androidSteps": [
+      "Otvorte hru cez tlačidlo Hraj v prehliadači Chrome.",
+      "Ťuknite na menu ⋮ vpravo hore (alebo na tlačidlo inštalácie v hre).",
+      "Zvoľte Pridať na plochu / Nainštalovať aplikáciu a potvrďte."
+    ],
+    "iosTitle": "iPhone a iPad (Safari)",
+    "iosSteps": [
+      "Otvorte hru v prehliadači Safari cez tlačidlo Hraj.",
+      "Ťuknite na ikonu Zdieľať (štvorček so šípkou nahor).",
+      "Vyberte Pridať na plochu a vpravo hore potvrďte Pridať."
+    ],
+    "ctaTitle": "Pripravení postaviť prvé domčeky?",
+    "ctaLead": "Hru netreba sťahovať z obchodu ani si zakladať účet. Otvorte ju priamo v prehliadači a začnite objavovať Mestečko vedomostí.",
+    "supportBtn": "Podporiť na Ko-fi",
+    "privacy": "Ochrana súkromia: herný postup ostáva uložený lokálne v prehliadači zariadenia. Hra zbiera len anonymné štatistiky návštevnosti, bez súborov cookie a bez osobných údajov. Za dobrovoľnú podporu na Ko-fi poďakujeme kódom na zvieratká do domu."
+  },
+  "en": {
+    "badge": "Free · No ads · No account required",
+    "trust": [
+      "Grades 1–9",
+      "7 languages · up to 6 profiles",
+      "Works offline"
+    ],
+    "featuresTitle": "What children find in the game",
+    "featuresLead": "Know It Town pairs school practice with building a painted island so children return to learning happily and without pressure.",
+    "features": [
+      {
+        "icon": "📚",
+        "title": "Grades 1–9 curriculum",
+        "text": "Maths, language, English, logic, science, physics and chemistry with smart mistake review and an adjustable custom grade."
+      },
+      {
+        "icon": "🏝️",
+        "title": "Living painted 2K island",
+        "text": "37 buildings, 4 seasons (Summer included), smooth day, dusk and night cycles, weather and up to 6 separate profiles on one device."
+      },
+      {
+        "icon": "🎮",
+        "title": "5 3D minigames",
+        "text": "Football, racing track, garage, harbour and factories as rewarding breaks between study blocks — tied into town life."
+      },
+      {
+        "icon": "🗣️",
+        "title": "7 languages and read-aloud",
+        "text": "Interface in Slovak, English, German, Russian, Chinese, Japanese and Hindi, with optional speech playback and English pronunciation."
+      },
+      {
+        "icon": "👨‍👩‍👧",
+        "title": "Parent zone 2.0",
+        "text": "Protected by a 4-digit PIN. Weekly statistics, tricky-question overview, a gentle break reminder and a full-family backup file."
+      },
+      {
+        "icon": "🔒",
+        "title": "Ad-free and private",
+        "text": "No accounts, passwords, pop-up ads or aggressive purchases. All progress stays stored locally in your browser."
+      }
+    ],
+    "parentsTitle": "For parents and schools",
+    "parentsLead": "Built for home practice and shared classroom tablets. One device supports up to six siblings or pupils, each with their own town, grade, language and statistics.",
+    "parentsItems": [
+      {
+        "title": "Easy curriculum controls",
+        "text": "Adjust age, custom grade and when physics and chemistry begin (grade 6 or 7) right in the parent zone."
+      },
+      {
+        "title": "Stress-free view of tricky spots",
+        "text": "Instead of harsh grades, see the exact questions that need practice together with the correct answers."
+      },
+      {
+        "title": "Healthy screen-time habits",
+        "text": "An optional daily break reminder (15 / 30 / 45 minutes) gently invites children to rest their eyes."
+      },
+      {
+        "title": "Family board and motivation",
+        "text": "Daily learning streaks, a local family board across profiles, portable JSON backups and master trophies for 37/37 buildings."
+      }
+    ],
+    "pwaTitle": "Install on a phone or tablet",
+    "pwaLead": "Know It Town is a Progressive Web App (PWA). After the first load you can pin it to the home screen and play full-screen even offline.",
+    "androidTitle": "Android (Chrome)",
+    "androidSteps": [
+      "Open the game with the Play button in Chrome.",
+      "Tap the ⋮ menu at the top right (or the install button inside the game).",
+      "Choose Add to Home screen / Install app and confirm."
+    ],
+    "iosTitle": "iPhone and iPad (Safari)",
+    "iosSteps": [
+      "Open the game in Safari using the Play button.",
+      "Tap the Share icon (square with an arrow pointing up).",
+      "Select Add to Home Screen and tap Add."
+    ],
+    "ctaTitle": "Ready to build the first houses?",
+    "ctaLead": "No app-store download and no sign-up required. Open it directly in your browser and start exploring Know It Town.",
+    "supportBtn": "Support on Ko-fi",
+    "privacy": "Privacy: game progress stays stored locally in your device browser. The game uses only anonymous visit statistics, with no cookies and no personal data. Voluntary Ko-fi supporters receive a thank-you code for in-house pets."
+  },
+  "de": {
+    "badge": "Kostenlos · Ohne Werbung · Ohne Konto",
+    "trust": [
+      "Klasse 1–9",
+      "7 Sprachen · bis zu 6 Profile",
+      "Funktioniert auch offline"
+    ],
+    "featuresTitle": "Was Kinder im Spiel erwartet",
+    "featuresLead": "Stadt des Wissens verbindet Schulstoff mit dem Aufbau einer gemalten Insel, damit Kinder gern und ohne Druck üben.",
+    "features": [
+      {
+        "icon": "📚",
+        "title": "Unterrichtsstoff Klasse 1–9",
+        "text": "Mathematik, Muttersprache, Englisch, Logik, Naturkunde, Physik und Chemie mit intelligenter Fehlerwiederholung und wählbarer Klassenstufe."
+      },
+      {
+        "icon": "🏝️",
+        "title": "Lebendige gemalte 2K-Insel",
+        "text": "37 Gebäude, 4 Jahreszeiten (Sommer inklusive), Tag, Dämmerung und Nacht, Wetter sowie bis zu 6 getrennte Profile auf einem Gerät."
+      },
+      {
+        "icon": "🎮",
+        "title": "5 3D-Minispiele",
+        "text": "Fußball, Rennstrecke, Garage, Hafen und Fabriken als Belohnung zwischen den Übungsrunden – direkt mit der Stadt verbunden."
+      },
+      {
+        "icon": "🗣️",
+        "title": "7 Sprachen und Vorlesen",
+        "text": "Oberfläche in Slowakisch, Englisch, Deutsch, Russisch, Chinesisch, Japanisch und Hindi, mit optionaler Sprachausgabe und englischer Aussprache."
+      },
+      {
+        "icon": "👨‍👩‍👧",
+        "title": "Elternbereich 2.0",
+        "text": "Mit 4-stelliger PIN geschützt. Wochenstatistik, Liste schwieriger Fragen, sanfte Pausenerinnerung und Familien-Backup in einer Datei."
+      },
+      {
+        "icon": "🔒",
+        "title": "Werbefrei und privat",
+        "text": "Keine Konten, keine Passwörter, keine Pop-up-Werbung. Der gesamte Spielfortschritt bleibt lokal im Browser gespeichert."
+      }
+    ],
+    "parentsTitle": "Für Eltern und Schulen",
+    "parentsLead": "Ideal für das Üben zu Hause und geteilte Schultablets. Ein Gerät unterstützt bis zu sechs Geschwister oder Schulkinder mit eigener Stadt, Klassenstufe und Statistik.",
+    "parentsItems": [
+      {
+        "title": "Einfache Lehrplan-Einstellungen",
+        "text": "Stellen Sie Alter, eigene Klassenstufe und den Beginn von Physik und Chemie (Klasse 6 oder 7) im Elternbereich ein."
+      },
+      {
+        "title": "Schwierige Themen ohne Druck",
+        "text": "Statt schlechter Noten sehen Sie genau die Fragen, die noch Übung brauchen – inklusive richtiger Antwort."
+      },
+      {
+        "title": "Gesunde Bildschirmzeit",
+        "text": "Eine optionale tägliche Pausenerinnerung (15 / 30 / 45 Minuten) lädt Kinder freundlich zu einer kurzen Augenpause ein."
+      },
+      {
+        "title": "Familientafel und Motivation",
+        "text": "Tägliche Lernserie, Familientafel für mehrere Profile, portables JSON-Backup und Meister-Trophäen für 37/37 Gebäude."
+      }
+    ],
+    "pwaTitle": "Auf Smartphone oder Tablet installieren",
+    "pwaLead": "Das Spiel funktioniert als moderne Web-App (PWA). Nach dem ersten Laden können Sie es auf den Startbildschirm legen und auch offline im Vollbild spielen.",
+    "androidTitle": "Android (Chrome)",
+    "androidSteps": [
+      "Öffnen Sie das Spiel über die Schaltfläche Spielen in Chrome.",
+      "Tippen Sie oben rechts auf ⋮ (oder auf den Installieren-Knopf im Spiel).",
+      "Wählen Sie Zum Startbildschirm hinzufügen / App installieren und bestätigen Sie."
+    ],
+    "iosTitle": "iPhone und iPad (Safari)",
+    "iosSteps": [
+      "Öffnen Sie das Spiel in Safari über die Schaltfläche Spielen.",
+      "Tippen Sie auf das Teilen-Symbol (Quadrat mit Pfeil nach oben).",
+      "Wählen Sie Zum Home-Bildschirm und bestätigen Sie mit Hinzufügen."
+    ],
+    "ctaTitle": "Bereit für die ersten Häuser?",
+    "ctaLead": "Kein App-Store-Download und keine Anmeldung nötig. Direkt im Browser öffnen und Stadt des Wissens entdecken.",
+    "supportBtn": "Auf Ko-fi unterstützen",
+    "privacy": "Datenschutz: Der Spielfortschritt bleibt lokal im Browser Ihres Geräts gespeichert. Das Spiel erfasst nur anonyme Besuchsstatistiken ohne Cookies und ohne personenbezogene Daten. Freiwillige Unterstützer auf Ko-fi erhalten einen Dankescode für Haustiere."
+  },
+  "ru": {
+    "badge": "Бесплатно · Без рекламы · Без регистрации",
+    "trust": [
+      "1–9 классы",
+      "7 языков · до 6 профилей",
+      "Работает офлайн"
+    ],
+    "featuresTitle": "Что ждёт детей в игре",
+    "featuresLead": "Город знаний соединяет школьные задания со строительством рисованного острова, чтобы дети возвращались к учёбе с удовольствием и без давления.",
+    "features": [
+      {
+        "icon": "📚",
+        "title": "Программа 1–9 классов",
+        "text": "Математика, родной язык, английский, логика, окружающий мир, физика и химия с умным повторением ошибок и выбором класса."
+      },
+      {
+        "icon": "🏝️",
+        "title": "Живой рисованный 2K-остров",
+        "text": "37 зданий, 4 времени года (лето в базе), плавная смена дня, сумерек и ночи, погода и до 6 отдельных профилей на одном устройстве."
+      },
+      {
+        "icon": "🎮",
+        "title": "5 мини-игр в 3D",
+        "text": "Футбол, гоночная трасса, гараж, порт и фабрики как награда и передышка между заданиями — все связаны с жизнью города."
+      },
+      {
+        "icon": "🗣️",
+        "title": "7 языков и озвучка вопросов",
+        "text": "Интерфейс на словацком, английском, немецком, русском, китайском, японском и хинди, плюс чтение вопросов вслух и английское произношение."
+      },
+      {
+        "icon": "👨‍👩‍👧",
+        "title": "Родительская зона 2.0",
+        "text": "Защищена 4-значным PIN-кодом. Недельная статистика, список сложных вопросов, мягкое напоминание о перерыве и копия всех профилей."
+      },
+      {
+        "icon": "🔒",
+        "title": "Без рекламы и приватно",
+        "text": "Никаких аккаунтов, паролей, всплывающей рекламы и навязчивых покупок. Весь прогресс хранится локально в браузере."
+      }
+    ],
+    "parentsTitle": "Для родителей и школ",
+    "parentsLead": "Удобно для домашних занятий и общих школьных планшетов. Одно устройство поддерживает до шести детей — у каждого свой город, класс, язык и статистика.",
+    "parentsItems": [
+      {
+        "title": "Гибкая настройка программы",
+        "text": "В родительской зоне можно задать возраст, нужный класс и начало физики и химии (6 или 7 класс)."
+      },
+      {
+        "title": "Сложные темы без стресса",
+        "text": "Вместо «плохих оценок» вы видите конкретные вопросы, в которых ребёнок ошибся, вместе с правильными ответами."
+      },
+      {
+        "title": "Здоровое время у экрана",
+        "text": "Необязательное напоминание о перерыве (15 / 30 / 45 минут) дружелюбно предлагает дать глазам отдохнуть."
+      },
+      {
+        "title": "Семейная доска и мотивация",
+        "text": "Серия учебных дней, общая доска для нескольких профилей, переносимая копия JSON и золотые трофеи за 37/37 зданий."
+      }
+    ],
+    "pwaTitle": "Как установить на телефон или планшет",
+    "pwaLead": "Игра работает как веб-приложение (PWA). После первой загрузки её можно добавить на экран «Домой» и запускать на весь экран даже без интернета.",
+    "androidTitle": "Android (Chrome)",
+    "androidSteps": [
+      "Откройте игру кнопкой Играть в браузере Chrome.",
+      "Нажмите меню ⋮ справа вверху (или кнопку установки внутри игры).",
+      "Выберите Добавить на главный экран / Установить приложение и подтвердите."
+    ],
+    "iosTitle": "iPhone и iPad (Safari)",
+    "iosSteps": [
+      "Откройте игру в Safari с помощью кнопки Играть.",
+      "Нажмите значок Поделиться (квадрат со стрелкой вверх).",
+      "Выберите На экран «Домой» и нажмите Добавить."
+    ],
+    "ctaTitle": "Готовы построить первые дома?",
+    "ctaLead": "Не нужно скачивать приложение из магазина или регистрироваться. Откройте прямо в браузере и начните строить Город знаний.",
+    "supportBtn": "Поддержать на Ko-fi",
+    "privacy": "Конфиденциальность: игровой прогресс сохраняется локально в браузере устройства. Игра собирает только анонимную статистику посещений без cookies и личных данных. Добровольную поддержку на Ko-fi мы благодарим кодом на питомцев."
+  },
+  "zh-cn": {
+    "badge": "免费 · 无广告 · 无需注册",
+    "trust": [
+      "1–9 年级",
+      "7 种语言 · 最多 6 个档案",
+      "支持离线游玩"
+    ],
+    "featuresTitle": "孩子们能在游戏中体验到什么",
+    "featuresLead": "《知识小镇》将学校练习与手绘岛屿建设结合起来，让孩子在没有压力的氛围里主动复习、快乐成长。",
+    "features": [
+      {
+        "icon": "📚",
+        "title": "覆盖 1–9 年级课程",
+        "text": "包含数学、母语、英语、逻辑、科学、物理与化学，支持智能错题复习和自定义年级。"
+      },
+      {
+        "icon": "🏝️",
+        "title": "生动的手绘 2K 岛屿",
+        "text": "37 座建筑、4 个季节（默认包含夏季）、昼夜黄昏交替、动态天气，以及同一设备上最多 6 个独立档案。"
+      },
+      {
+        "icon": "🎮",
+        "title": "5 款 3D 小游戏",
+        "text": "足球、赛道、车库、港口与工厂，作为学习之余的奖励与调剂，并和小镇成长紧密相连。"
+      },
+      {
+        "icon": "🗣️",
+        "title": "7 种语言与语音朗读",
+        "text": "界面支持斯洛伐克语、英语、德语、俄语、简体中文、日语和印地语，支持题目朗读与英语发音。"
+      },
+      {
+        "icon": "👨‍👩‍👧",
+        "title": "家长专区 2.0",
+        "text": "4 位 PIN 码保护，提供每周统计、易错题清单、柔和的休息提醒以及全部档案一键备份。"
+      },
+      {
+        "icon": "🔒",
+        "title": "无广告且保护隐私",
+        "text": "无需账号密码、无弹窗广告、无诱导消费。孩子的全部进度都保存在本地浏览器中。"
+      }
+    ],
+    "parentsTitle": "面向家长与学校",
+    "parentsLead": "既适合家庭练习，也适合课堂共用平板。一台设备可容纳最多 6 位兄弟姐妹或学生，每人拥有独立小镇、年级、语言和统计。",
+    "parentsItems": [
+      {
+        "title": "灵活调整课程",
+        "text": "在家长专区可调整年龄、自定义年级，以及物理和化学的起始年级（6 或 7 年级）。"
+      },
+      {
+        "title": "轻松查看薄弱环节",
+        "text": "不贴“差评”标签，直接展示容易出错的具体题目与正确答案，方便温和巩固。"
+      },
+      {
+        "title": "健康的屏幕时间",
+        "text": "可选的每日休息提醒（15 / 30 / 45 分钟）会友好地提醒孩子让眼睛休息一下。"
+      },
+      {
+        "title": "家庭榜与长期动力",
+        "text": "连续学习天数、多档案家庭榜、可迁移的 JSON 备份，以及集齐 37/37 建筑后的大师奖杯。"
+      }
+    ],
+    "pwaTitle": "安装到手机或平板",
+    "pwaLead": "本游戏支持 PWA 网页应用模式。首次加载后添加到主屏幕，即可全屏运行并在离线状态下继续游玩。",
+    "androidTitle": "Android（Chrome）",
+    "androidSteps": [
+      "在 Chrome 中点击“开始游戏”按钮打开游戏。",
+      "点击右上角菜单 ⋮（或游戏内的安装按钮）。",
+      "选择“添加到主屏幕 / 安装应用”并确认。"
+    ],
+    "iosTitle": "iPhone 与 iPad（Safari）",
+    "iosSteps": [
+      "在 Safari 中点击“开始游戏”按钮打开游戏。",
+      "点击底部的“分享”图标（带向上箭头的方块）。",
+      "选择“添加到主屏幕”并在右上角点击“添加”。"
+    ],
+    "ctaTitle": "准备好建起第一座小屋了吗？",
+    "ctaLead": "无需应用商店下载，也无需注册账号。直接在浏览器打开，开启你的《知识小镇》。",
+    "supportBtn": "在 Ko-fi 支持",
+    "privacy": "隐私说明：游戏进度仅保存在您的设备浏览器本地。游戏仅收集匿名访问统计，不使用 Cookie 或个人数据。自愿在 Ko-fi 支持的朋友将获赠宠物解锁码作为感谢。"
+  },
+  "fr": {
+    "badge": "Gratuit · Sans publicité · Sans inscription",
+    "trust": [
+      "Du primaire au collège (1–9)",
+      "7 langues · jusqu’à 6 profils",
+      "Fonctionne hors ligne"
+    ],
+    "featuresTitle": "Ce que les enfants découvrent dans le jeu",
+    "featuresLead": "La ville du savoir associe les exercices scolaires à la construction d’une île illustrée pour que les enfants reviennent apprendre avec plaisir et sans pression.",
+    "features": [
+      {
+        "icon": "📚",
+        "title": "Programme sur 9 niveaux",
+        "text": "Mathématiques, langue maternelle, anglais, logique, sciences, physique et chimie avec révision intelligente des erreurs et niveau personnalisable."
+      },
+      {
+        "icon": "🏝️",
+        "title": "Île 2K vivante et illustrée",
+        "text": "37 bâtiments, 4 saisons (été inclus), cycle jour/crépuscule/nuit, météo et jusqu’à 6 profils distincts sur un même appareil."
+      },
+      {
+        "icon": "🎮",
+        "title": "5 mini-jeux en 3D",
+        "text": "Football, circuit de course, garage, port et usines comme récompense entre les séries de questions — reliés à la vie de la ville."
+      },
+      {
+        "icon": "🗣️",
+        "title": "7 langues et lecture à voix haute",
+        "text": "Interface en slovaque, anglais, allemand, russe, chinois, japonais et hindi, avec lecture vocale des questions et prononciation anglaise."
+      },
+      {
+        "icon": "👨‍👩‍👧",
+        "title": "Espace parents 2.0",
+        "text": "Protégé par un code PIN à 4 chiffres : statistiques hebdomadaires, questions difficiles, rappel de pause et sauvegarde familiale complète."
+      },
+      {
+        "icon": "🔒",
+        "title": "Sans pub et confidentiel",
+        "text": "Aucun compte, mot de passe ni publicité intrusive. Toute la progression reste enregistrée localement dans le navigateur."
+      }
+    ],
+    "parentsTitle": "Pour les parents et les écoles",
+    "parentsLead": "Conçu pour s’entraîner à la maison comme sur des tablettes de classe partagées. Un appareil accueille jusqu’à six enfants, chacun avec sa ville, son niveau, sa langue et ses statistiques.",
+    "parentsItems": [
+      {
+        "title": "Réglages pédagogiques simples",
+        "text": "Ajustez l’âge, le niveau scolaire personnalisé et le début de la physique et de la chimie (6e ou 7e année)."
+      },
+      {
+        "title": "Suivi des points faibles sans stress",
+        "text": "Plutôt que de mauvaises notes, consultez les questions qui posent problème avec la bonne réponse."
+      },
+      {
+        "title": "Temps d’écran équilibré",
+        "text": "Un rappel de pause quotidien facultatif (15 / 30 / 45 minutes) invite gentiment les yeux à se reposer."
+      },
+      {
+        "title": "Tableau familial et motivation",
+        "text": "Série de jours d’apprentissage, tableau familial multi-profils, sauvegarde JSON portable et trophées maîtres pour 37/37 bâtiments."
+      }
+    ],
+    "pwaTitle": "Installer sur téléphone ou tablette",
+    "pwaLead": "Le jeu fonctionne comme une application web (PWA). Après le premier chargement, ajoutez-le à l’écran d’accueil pour jouer en plein écran même hors ligne.",
+    "androidTitle": "Android (Chrome)",
+    "androidSteps": [
+      "Ouvrez le jeu via le bouton Jouer dans Chrome.",
+      "Appuyez sur le menu ⋮ en haut à droite (ou sur le bouton d’installation du jeu).",
+      "Choisissez Ajouter à l’écran d’accueil / Installer l’application et confirmez."
+    ],
+    "iosTitle": "iPhone et iPad (Safari)",
+    "iosSteps": [
+      "Ouvrez le jeu dans Safari via le bouton Jouer.",
+      "Appuyez sur l’icône Partager (carré avec une flèche vers le haut).",
+      "Sélectionnez Sur l’écran d’accueil puis appuyez sur Ajouter."
+    ],
+    "ctaTitle": "Prêts à bâtir les premières maisons ?",
+    "ctaLead": "Aucun téléchargement depuis un magasin d’applications ni compte requis. Ouvrez directement dans le navigateur et découvrez La ville du savoir.",
+    "supportBtn": "Soutenir sur Ko-fi",
+    "privacy": "Confidentialité : la progression reste stockée localement dans le navigateur de votre appareil. Le jeu collecte uniquement des statistiques de visite anonymes, sans cookies ni données personnelles. Un soutien volontaire sur Ko-fi est remercié par un code pour débloquer des animaux de compagnie."
+  },
+  "hu": {
+    "badge": "Ingyenes · Reklámmentes · Regisztráció nélkül",
+    "trust": [
+      "1–9. évfolyam",
+      "7 nyelv · akár 6 profil",
+      "Offline is működik"
+    ],
+    "featuresTitle": "Mit találnak a gyerekek a játékban",
+    "featuresLead": "A tudás városa az iskolai gyakorlást egy festett sziget építésével kapcsolja össze, hogy a gyerekek örömmel és nyomás nélkül térjenek vissza tanulni.",
+    "features": [
+      {
+        "icon": "📚",
+        "title": "1–9. évfolyam tananyaga",
+        "text": "Matematika, anyanyelv, angol, logika, természetismeret, fizika és kémia okos hibaismetléssel és szabadon állítható évfolyammal."
+      },
+      {
+        "icon": "🏝️",
+        "title": "Élő, festett 2K sziget",
+        "text": "37 épület, 4 évszak (a nyár alapból elérhető), nappal, alkony és éjszaka, időjárás, valamint akár 6 külön profil egyetlen eszközön."
+      },
+      {
+        "icon": "🎮",
+        "title": "5 db 3D minijáték",
+        "text": "Foci, versenypálya, garázs, kikötő és gyárak jutalomként a feladatok között — mind szorosan kapcsolódik a városhoz."
+      },
+      {
+        "icon": "🗣️",
+        "title": "7 nyelv és felolvasás",
+        "text": "Szlovák, angol, német, orosz, kínai, japán és hindi felület, opcionális felolvasással és angol kiejtéssel."
+      },
+      {
+        "icon": "👨‍👩‍👧",
+        "title": "Szülői zóna 2.0",
+        "text": "4 számjegyű PIN-kóddal védve. Heti statisztika, nehezebb kérdések listája, kíméletes szünet-emlékeztető és teljes családi mentés."
+      },
+      {
+        "icon": "🔒",
+        "title": "Reklámmentes és biztonságos",
+        "text": "Nincs fiók, jelszó vagy felugró reklám. A teljes haladás helyben, a készülék böngészőjében tárolódik."
+      }
+    ],
+    "parentsTitle": "Szülőknek és iskoláknak",
+    "parentsLead": "Otthoni gyakorlásra és közös iskolai tabletekre tervezve. Egy készüléken akár hat testvér vagy tanuló is játszhat külön várossal, évfolyammal, nyelvvel és statisztikával.",
+    "parentsItems": [
+      {
+        "title": "Egyszerű tananyag-beállítás",
+        "text": "A szülői zónában módosítható az életkor, az egyéni évfolyam, valamint a fizika és kémia kezdete (6. vagy 7. osztály)."
+      },
+      {
+        "title": "Nehézségek áttekintése stressz nélkül",
+        "text": "„Rossz jegyek” helyett pontosan azokat a kérdéseket látja, amelyek még gyakorlásra szorulnak — a helyes válasszal együtt."
+      },
+      {
+        "title": "Egészséges képernyőidő",
+        "text": "Az opcionális napi szünet-emlékeztető (15 / 30 / 45 perc) barátságosan jelzi, hogy ideje pihentetni a szemet."
+      },
+      {
+        "title": "Családi tábla és motiváció",
+        "text": "Napi tanulási sorozat, többprofilos családi tábla, hordozható JSON biztonsági mentés és mestertrófeák a 37/37 épülethez."
+      }
+    ],
+    "pwaTitle": "Telepítés telefonra vagy tabletre",
+    "pwaLead": "A játék modern webalkalmazásként (PWA) működik. Az első betöltés után a kezdőképernyőre tehető, és internet nélkül is teljes képernyőn fut.",
+    "androidTitle": "Android (Chrome)",
+    "androidSteps": [
+      "Nyissa meg a játékot a Játék indítása gombbal a Chrome-ban.",
+      "Koppintson a jobb felső ⋮ menüre (vagy a játékon belüli telepítés gombra).",
+      "Válassza a Hozzáadás a kezdőképernyőhöz / Alkalmazás telepítése lehetőséget, majd erősítse meg."
+    ],
+    "iosTitle": "iPhone és iPad (Safari)",
+    "iosSteps": [
+      "Nyissa meg a játékot Safariban a Játék indítása gombbal.",
+      "Koppintson a Megosztás ikonra (felfelé mutató nyíl a négyzetben).",
+      "Válassza a Főképernyőhöz adás lehetőséget, majd koppintson a Hozzáadás gombra."
+    ],
+    "ctaTitle": "Készen állsz az első házak felépítésére?",
+    "ctaLead": "Nem kell áruházból letölteni vagy fiókot létrehozni. Nyisd meg közvetlenül a böngészőben, és fedezd fel A tudás városát.",
+    "supportBtn": "Támogatás a Ko-fin",
+    "privacy": "Adatvédelem: a játék állása helyben, a böngészőben tárolódik. A játék kizárólag névtelen látogatottsági statisztikát használ sütik és személyes adatok nélkül. Az önkéntes Ko-fi támogatást kisállatokat feloldó kóddal köszönjük meg."
+  }
+}

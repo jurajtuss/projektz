@@ -91,6 +91,73 @@
           <img src="/assets/{{ 'mestecko-vedomosti-sk.webp' if lang == 'sk' else 'mestecko-vedomosti.webp' }}" alt="{{ ui.gameImage }}" width="1536" height="848">
           <a class="game-play" href="{{ site.game }}"><span aria-hidden="true">▶</span> {{ ui.play }}</a>
         </div>
+        {% set gs = gameShowcase[lang] %}
+        {% if gs %}
+        <div class="game-showcase">
+          <div class="game-trust">
+            <span class="game-badge">{{ gs.badge }}</span>
+            <ul class="game-pills">
+              {% for item in gs.trust %}<li>✓ {{ item }}</li>{% endfor %}
+            </ul>
+          </div>
+
+          <section class="game-section" aria-labelledby="game-features-title">
+            <h2 id="game-features-title">{{ gs.featuresTitle }}</h2>
+            <p class="game-lead">{{ gs.featuresLead }}</p>
+            <div class="game-grid">
+              {% for card in gs.features %}
+              <article class="game-card">
+                <span class="game-card-icon" aria-hidden="true">{{ card.icon }}</span>
+                <h3>{{ card.title }}</h3>
+                <p>{{ card.text }}</p>
+              </article>
+              {% endfor %}
+            </div>
+          </section>
+
+          <section class="game-section game-parents" aria-labelledby="game-parents-title">
+            <h2 id="game-parents-title">{{ gs.parentsTitle }}</h2>
+            <p class="game-lead">{{ gs.parentsLead }}</p>
+            <ul class="game-list">
+              {% for item in gs.parentsItems %}
+              <li>
+                <strong>{{ item.title }}</strong>
+                <span>{{ item.text }}</span>
+              </li>
+              {% endfor %}
+            </ul>
+          </section>
+
+          <section class="game-section game-pwa" aria-labelledby="game-pwa-title">
+            <h2 id="game-pwa-title">{{ gs.pwaTitle }}</h2>
+            <p class="game-lead">{{ gs.pwaLead }}</p>
+            <div class="game-grid game-grid-2">
+              <article class="game-card">
+                <h3>{{ gs.androidTitle }}</h3>
+                <ol class="game-steps">
+                  {% for step in gs.androidSteps %}<li>{{ step }}</li>{% endfor %}
+                </ol>
+              </article>
+              <article class="game-card">
+                <h3>{{ gs.iosTitle }}</h3>
+                <ol class="game-steps">
+                  {% for step in gs.iosSteps %}<li>{{ step }}</li>{% endfor %}
+                </ol>
+              </article>
+            </div>
+          </section>
+
+          <section class="game-footer-cta" aria-labelledby="game-cta-title">
+            <h2 id="game-cta-title">{{ gs.ctaTitle }}</h2>
+            <p class="game-lead">{{ gs.ctaLead }}</p>
+            <div class="game-cta-row">
+              <a class="game-play" href="{{ site.game }}"><span aria-hidden="true">▶</span> {{ ui.play }}</a>
+              <a class="game-support" href="https://ko-fi.com/jurajtuss" target="_blank" rel="noopener noreferrer">{{ gs.supportBtn }}</a>
+            </div>
+            <p class="game-privacy">{{ gs.privacy }}</p>
+          </section>
+        </div>
+        {% endif %}
         {% endif %}
       </div>
     </article>
