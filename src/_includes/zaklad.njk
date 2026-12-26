@@ -28,11 +28,139 @@
   <link rel="icon" href="/assets/projektz.ico">
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
   <link rel="stylesheet" href="/assets/web.css">
-  <script src="/assets/menu.js" defer></script>
+  {% if kind != "game" %}<script src="/assets/menu.js" defer></script>{% endif %}
 </head>
-<body{% if kind == "welcome" %} class="welcome"{% elif current == "articles" and lang == "en" %} class="english-essays"{% elif current == "articles" and lang == "de" %} class="german-essays"{% endif %}>
+<body{% if kind == "welcome" %} class="welcome"{% elif kind == "game" %} class="game-standalone"{% elif current == "articles" and lang == "en" %} class="english-essays"{% elif current == "articles" and lang == "de" %} class="german-essays"{% endif %}>
 {% set home = navigation[lang][0] %}
 <a class="skip" href="#obsah">{{ ui.skip }}</a>
+{% if kind == "game" %}
+{% set gs = gameShowcase[lang] %}
+<header class="ms-wrap ms-topbar">
+  <div class="ms-brand-group">
+    <a class="ms-brand" href="{{ site.game }}">
+      <img src="/assets/logo-mestecko.webp" alt="" width="384" height="384">
+      <span>{{ heading | escape }}</span>
+    </a>
+    <a class="brand" href="{{ home[2] }}" aria-label="Projekt:Z · {{ ui.story }} · {{ ui.game }} · {{ ui.languages }}">{{ gs.backSite }}</a>
+  </div>
+  <nav class="ms-nav" aria-label="{{ heading | escape }}">
+    <a href="#funkcie">{{ gs.navFeatures }}</a>
+    <a href="#rodicia-skoly">{{ gs.navParents }}</a>
+    <a href="#instalacia">{{ gs.navInstall }}</a>
+    <a class="ms-btn ms-btn-gold ms-btn-sm" href="{{ site.game }}">{{ gs.navPlay }}</a>
+  </nav>
+</header>
+<main id="obsah" class="ms-wrap" tabindex="-1">
+  <section class="ms-hero" aria-labelledby="ms-hero-title">
+    <div>
+      <span class="ms-pill">✨ {{ gs.badge }}</span>
+      <h1 class="ms-kicker">{{ heading | escape }}</h1>
+      <h2 id="ms-hero-title" class="ms-h1">{{ gs.heroTitle }}</h2>
+      <p class="ms-lead">{{ gs.heroLead }}</p>
+      <div class="ms-cta-row">
+        <a class="ms-btn ms-btn-primary" href="{{ site.game }}">{{ gs.ctaPlay }}</a>
+        <a class="ms-btn ms-btn-outline" href="#rodicia-skoly">{{ gs.ctaParents }}</a>
+      </div>
+      <div class="ms-trust-row">
+        {% for item in gs.trust %}<span>✓ {{ item }}</span>{% endfor %}
+      </div>
+    </div>
+    <figure class="ms-hero-visual">
+      <img src="/assets/{{ 'mestecko-vedomosti-sk.webp' if lang == 'sk' else 'mestecko-vedomosti.webp' }}" alt="{{ ui.gameImage }}" width="1536" height="848">
+      <figcaption class="ms-hero-caption">
+        <span><strong>{{ gs.captionStrong }}</strong> {{ gs.captionRest }}</span>
+        <span>{{ gs.captionDevices }}</span>
+      </figcaption>
+    </figure>
+  </section>
+
+  <section id="funkcie" class="ms-section" aria-labelledby="ms-features-title">
+    <div class="ms-section-head">
+      <span class="ms-eyebrow">{{ gs.featuresEyebrow }}</span>
+      <h2 id="ms-features-title">{{ gs.featuresTitle }}</h2>
+      <p>{{ gs.featuresLead }}</p>
+    </div>
+    <div class="ms-grid-3">
+      {% for card in gs.features %}
+      <article class="ms-card">
+        <div class="ms-card-icon" aria-hidden="true">{{ card.icon }}</div>
+        <h3>{{ card.title }}</h3>
+        <p>{{ card.text }}</p>
+      </article>
+      {% endfor %}
+    </div>
+  </section>
+
+  <section id="rodicia-skoly" class="ms-section" aria-labelledby="ms-parents-title">
+    <div class="ms-panel">
+      <div>
+        <span class="ms-eyebrow">{{ gs.parentsEyebrow }}</span>
+        <h2 id="ms-parents-title">{{ gs.parentsHeadline }}</h2>
+        <p>{{ gs.parentsLead }}</p>
+        <p>{{ gs.parentsBody2 }}</p>
+        <a class="ms-btn ms-btn-gold" href="{{ site.game }}">{{ gs.parentsBtn }}</a>
+      </div>
+      <ul class="ms-checklist">
+        {% for item in gs.parentsItems %}
+        <li>
+          <strong>{{ item.title }}</strong>
+          {{ item.text }}
+        </li>
+        {% endfor %}
+      </ul>
+    </div>
+  </section>
+
+  <section id="instalacia" class="ms-section" aria-labelledby="ms-install-title">
+    <div class="ms-section-head">
+      <span class="ms-eyebrow">{{ gs.pwaEyebrow }}</span>
+      <h2 id="ms-install-title">{{ gs.pwaTitle }}</h2>
+      <p>{{ gs.pwaLead }}</p>
+    </div>
+    <div class="ms-grid-2">
+      <article class="ms-card">
+        <h3>{{ gs.androidTitle }}</h3>
+        <ol class="ms-steps">
+          {% for step in gs.androidSteps %}<li>{{ step }}</li>{% endfor %}
+        </ol>
+      </article>
+      <article class="ms-card">
+        <h3>{{ gs.iosTitle }}</h3>
+        <ol class="ms-steps">
+          {% for step in gs.iosSteps %}<li>{{ step }}</li>{% endfor %}
+        </ol>
+      </article>
+    </div>
+  </section>
+
+  <section class="ms-footer-cta" aria-labelledby="ms-cta-title">
+    <h2 id="ms-cta-title">{{ gs.ctaTitle }}</h2>
+    <p>{{ gs.ctaLead }}</p>
+    <div class="ms-cta-row ms-cta-center">
+      <a class="ms-btn ms-btn-primary" href="{{ site.game }}">{{ gs.ctaPlay }}</a>
+      <a class="ms-btn ms-btn-outline" href="https://ko-fi.com/jurajtuss" target="_blank" rel="noopener noreferrer">{{ gs.supportBtn }}</a>
+    </div>
+  </section>
+
+  <div class="ms-privacy-bar">
+    <p>{{ gs.privacy }}</p>
+    <div class="ms-privacy-links">
+      <a href="{{ site.game }}">{{ gs.navPlay }}</a>
+      <a href="https://ko-fi.com/jurajtuss" target="_blank" rel="noopener noreferrer">Ko-fi</a>
+      <a href="{{ home[2] }}">{{ gs.backSite }}</a>
+    </div>
+  </div>
+</main>
+<footer class="ms-wrap ms-footer">
+  <nav class="flags" aria-label="{{ ui.languages }}">
+    {% for code, local in locales %}
+    <a href="{{ code | languageUrl(translationKey, collections.translations) }}" lang="{{ code }}" hreflang="{{ code }}" aria-label="{{ local.name }}" title="{{ local.name }}"><img src="/assets/flags/{{ code }}.png" alt="" width="18" height="12" loading="lazy"></a>
+    {% endfor %}
+  </nav>
+  <p>Juraj Tušš © 1.8.2018</p>
+  {% if ui.translationCredit %}<p>{{ ui.translationCredit }}</p>{% endif %}
+</footer>
+{% else %}
 <header class="masthead">
   <div class="head-inner">
     <a class="brand" href="/" aria-label="Projekt:Z · {{ ui.story }} · {{ ui.game }} · {{ ui.languages }}">
@@ -85,79 +213,6 @@
           <a href="https://www.facebook.com/sharer/sharer.php?u={{ page.url | absolute | urlencode }}" rel="noopener">Facebook</a>
           <a href="https://twitter.com/intent/tweet?url={{ page.url | absolute | urlencode }}&amp;text={{ heading | urlencode }}" rel="noopener">X</a>
         </div>
-        {% elif kind == "game" %}
-        <div class="game-intro">
-          <p>{{ ui.description }}</p>
-          <img src="/assets/{{ 'mestecko-vedomosti-sk.webp' if lang == 'sk' else 'mestecko-vedomosti.webp' }}" alt="{{ ui.gameImage }}" width="1536" height="848">
-          <a class="game-play" href="{{ site.game }}"><span aria-hidden="true">▶</span> {{ ui.play }}</a>
-        </div>
-        {% set gs = gameShowcase[lang] %}
-        {% if gs %}
-        <div class="game-showcase">
-          <div class="game-trust">
-            <span class="game-badge">{{ gs.badge }}</span>
-            <ul class="game-pills">
-              {% for item in gs.trust %}<li>✓ {{ item }}</li>{% endfor %}
-            </ul>
-          </div>
-
-          <section class="game-section" aria-labelledby="game-features-title">
-            <h2 id="game-features-title">{{ gs.featuresTitle }}</h2>
-            <p class="game-lead">{{ gs.featuresLead }}</p>
-            <div class="game-grid">
-              {% for card in gs.features %}
-              <article class="game-card">
-                <span class="game-card-icon" aria-hidden="true">{{ card.icon }}</span>
-                <h3>{{ card.title }}</h3>
-                <p>{{ card.text }}</p>
-              </article>
-              {% endfor %}
-            </div>
-          </section>
-
-          <section class="game-section game-parents" aria-labelledby="game-parents-title">
-            <h2 id="game-parents-title">{{ gs.parentsTitle }}</h2>
-            <p class="game-lead">{{ gs.parentsLead }}</p>
-            <ul class="game-list">
-              {% for item in gs.parentsItems %}
-              <li>
-                <strong>{{ item.title }}</strong>
-                <span>{{ item.text }}</span>
-              </li>
-              {% endfor %}
-            </ul>
-          </section>
-
-          <section class="game-section game-pwa" aria-labelledby="game-pwa-title">
-            <h2 id="game-pwa-title">{{ gs.pwaTitle }}</h2>
-            <p class="game-lead">{{ gs.pwaLead }}</p>
-            <div class="game-grid game-grid-2">
-              <article class="game-card">
-                <h3>{{ gs.androidTitle }}</h3>
-                <ol class="game-steps">
-                  {% for step in gs.androidSteps %}<li>{{ step }}</li>{% endfor %}
-                </ol>
-              </article>
-              <article class="game-card">
-                <h3>{{ gs.iosTitle }}</h3>
-                <ol class="game-steps">
-                  {% for step in gs.iosSteps %}<li>{{ step }}</li>{% endfor %}
-                </ol>
-              </article>
-            </div>
-          </section>
-
-          <section class="game-footer-cta" aria-labelledby="game-cta-title">
-            <h2 id="game-cta-title">{{ gs.ctaTitle }}</h2>
-            <p class="game-lead">{{ gs.ctaLead }}</p>
-            <div class="game-cta-row">
-              <a class="game-play" href="{{ site.game }}"><span aria-hidden="true">▶</span> {{ ui.play }}</a>
-              <a class="game-support" href="https://ko-fi.com/jurajtuss" target="_blank" rel="noopener noreferrer">{{ gs.supportBtn }}</a>
-            </div>
-            <p class="game-privacy">{{ gs.privacy }}</p>
-          </section>
-        </div>
-        {% endif %}
         {% endif %}
       </div>
     </article>
@@ -174,6 +229,7 @@
   <p>Juraj Tušš © 1.8.2018</p>
   {% if ui.translationCredit %}<p>{{ ui.translationCredit }}</p>{% endif %}
 </footer>
+{% endif %}
 {% if site.analytics %}<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"{{ site.analytics }}"}'></script>{% endif %}
 </body>
 </html>
